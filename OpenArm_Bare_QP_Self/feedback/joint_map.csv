@@ -1,0 +1,8 @@
+﻿axis,sim_joint,sim_axis_local_xyz,actual_joint_name,motor_model,bus,tx_id,rx_id,direction_vs_sim,zero_offset_rad,min_verified_rad,max_verified_rad,effort_source_and_sign,evidence,reviewer
+J1,right_joint_1,0 0 1,,,,,,,,,,,,
+J2,right_joint_2,-1 0 0,,,,,,,,,,,,
+J3,right_joint_3,0 0 1,,,,,,,,,,,,
+J4,right_joint_4,0 1 0,,,,,,,,,,,,
+J5,right_joint_5,0 0 1,,,,,,,,,,,,
+J6,right_joint_6,1 0 0,,,,,,,,,,,,
+J7,right_joint_7,0 1 0,,,,,,,,,,,,

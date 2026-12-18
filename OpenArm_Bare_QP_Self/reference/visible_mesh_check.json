@@ -1,0 +1,215 @@
+{
+  "self_column_raw": {
+    "frames": 192,
+    "focus_pairs": [
+      [
+        "right_link5",
+        "world"
+      ],
+      [
+        "right_link6",
+        "world"
+      ],
+      [
+        "right_link7",
+        "world"
+      ]
+    ],
+    "all_pairs_stride": 15,
+    "minima_mm": {
+      "right_link1 right_link3": 17.0639,
+      "right_link1 right_link4": 143.5678,
+      "right_link1 right_link5": 234.756,
+      "right_link1 right_link6": 315.9065,
+      "right_link1 right_link6_bar": 300.1776,
+      "right_link1 right_link6_crank": 268.0485,
+      "right_link1 right_link7": 323.3388,
+      "right_link2 right_link4": 125.0886,
+      "right_link2 right_link5": 218.8052,
+      "right_link2 right_link6": 302.7434,
+      "right_link2 right_link6_bar": 282.4516,
+      "right_link2 right_link6_crank": 252.2948,
+      "right_link2 right_link7": 310.7481,
+      "right_link2 world": 12.1564,
+      "right_link3 right_link5": 61.0242,
+      "right_link3 right_link6": 146.1567,
+      "right_link3 right_link6_bar": 105.2597,
+      "right_link3 right_link6_crank": 89.0342,
+      "right_link3 right_link7": 165.8729,
+      "right_link3 world": 27.242,
+      "right_link4 right_link6": 83.0995,
+      "right_link4 right_link6_bar": 38.4813,
+      "right_link4 right_link6_crank": 27.0501,
+      "right_link4 right_link7": 101.9999,
+      "right_link4 world": 52.1487,
+      "right_link5 right_link7": 19.0415,
+      "right_link5 world": 0.0,
+      "right_link6 right_link6_crank": 26.8144,
+      "right_link6 world": 4.7849,
+      "right_link6_bar right_link7": 38.1828,
+      "right_link6_bar world": 29.0331,
+      "right_link6_crank right_link7": 45.8793,
+      "right_link6_crank world": 34.3619,
+      "right_link7 world": 15.1883
+    },
+    "intersections": [
+      [
+        190,
+        "right_link5 world"
+      ],
+      [
+        191,
+        "right_link5 world"
+      ]
+    ]
+  },
+  "self_column_qp": {
+    "frames": 305,
+    "focus_pairs": [
+      [
+        "right_link5",
+        "world"
+      ],
+      [
+        "right_link6",
+        "world"
+      ],
+      [
+        "right_link7",
+        "world"
+      ]
+    ],
+    "all_pairs_stride": 15,
+    "minima_mm": {
+      "right_link1 right_link3": 17.0897,
+      "right_link1 right_link4": 143.3334,
+      "right_link1 right_link5": 234.756,
+      "right_link1 right_link6": 316.2834,
+      "right_link1 right_link6_bar": 300.1776,
+      "right_link1 right_link6_crank": 268.0485,
+      "right_link1 right_link7": 324.1604,
+      "right_link2 right_link4": 124.9632,
+      "right_link2 right_link5": 218.8052,
+      "right_link2 right_link6": 302.7526,
+      "right_link2 right_link6_bar": 282.4516,
+      "right_link2 right_link6_crank": 252.2948,
+      "right_link2 right_link7": 310.7746,
+      "right_link2 world": 12.1564,
+      "right_link3 right_link5": 61.0121,
+      "right_link3 right_link6": 146.1567,
+      "right_link3 right_link6_bar": 105.2143,
+      "right_link3 right_link6_crank": 89.0121,
+      "right_link3 right_link7": 165.7619,
+      "right_link3 world": 28.3597,
+      "right_link4 right_link6": 83.0832,
+      "right_link4 right_link6_bar": 38.4576,
+      "right_link4 right_link6_crank": 27.05,
+      "right_link4 right_link7": 101.9999,
+      "right_link4 world": 56.624,
+      "right_link5 right_link7": 19.0415,
+      "right_link5 world": 5.7847,
+      "right_link6 right_link6_crank": 26.799,
+      "right_link6 world": 5.5955,
+      "right_link6_bar right_link7": 38.1828,
+      "right_link6_bar world": 36.3227,
+      "right_link6_crank right_link7": 45.8793,
+      "right_link6_crank world": 39.7482,
+      "right_link7 world": 15.1995
+    },
+    "intersections": []
+  },
+  "self_fold_raw": {
+    "frames": 305,
+    "focus_pairs": [
+      [
+        "right_link3",
+        "right_link5"
+      ]
+    ],
+    "all_pairs_stride": 15,
+    "minima_mm": {
+      "right_link1 right_link3": 17.4732,
+      "right_link1 right_link4": 79.2881,
+      "right_link1 right_link5": 51.4999,
+      "right_link1 right_link6": 56.0946,
+      "right_link1 right_link6_bar": 119.307,
+      "right_link1 right_link6_crank": 68.9861,
+      "right_link1 right_link7": 53.4712,
+      "right_link2 right_link4": 62.3537,
+      "right_link2 right_link5": 44.1429,
+      "right_link2 right_link6": 64.3166,
+      "right_link2 right_link6_bar": 109.7276,
+      "right_link2 right_link6_crank": 59.1196,
+      "right_link2 right_link7": 66.2363,
+      "right_link2 world": 12.1994,
+      "right_link3 right_link5": 12.5501,
+      "right_link3 right_link6": 57.6184,
+      "right_link3 right_link6_bar": 75.6909,
+      "right_link3 right_link6_crank": 31.3547,
+      "right_link3 right_link7": 62.5147,
+      "right_link3 world": 62.3802,
+      "right_link4 right_link6": 83.1,
+      "right_link4 right_link6_bar": 38.4821,
+      "right_link4 right_link6_crank": 27.0501,
+      "right_link4 right_link7": 102.0,
+      "right_link4 world": 118.593,
+      "right_link5 right_link7": 19.0415,
+      "right_link5 world": 88.7131,
+      "right_link6 right_link6_crank": 26.8149,
+      "right_link6 world": 90.1204,
+      "right_link6_bar right_link7": 38.1829,
+      "right_link6_bar world": 141.0628,
+      "right_link6_crank right_link7": 45.8794,
+      "right_link6_crank world": 105.4493,
+      "right_link7 world": 90.6139
+    },
+    "intersections": []
+  },
+  "self_fold_qp": {
+    "frames": 305,
+    "focus_pairs": [
+      [
+        "right_link3",
+        "right_link5"
+      ]
+    ],
+    "all_pairs_stride": 15,
+    "minima_mm": {
+      "right_link1 right_link3": 17.4732,
+      "right_link1 right_link4": 81.9165,
+      "right_link1 right_link5": 59.5993,
+      "right_link1 right_link6": 66.3674,
+      "right_link1 right_link6_bar": 127.0773,
+      "right_link1 right_link6_crank": 76.537,
+      "right_link1 right_link7": 63.9959,
+      "right_link2 right_link4": 65.9289,
+      "right_link2 right_link5": 52.3467,
+      "right_link2 right_link6": 73.0406,
+      "right_link2 right_link6_bar": 117.3518,
+      "right_link2 right_link6_crank": 66.6701,
+      "right_link2 right_link7": 75.3808,
+      "right_link2 world": 12.1994,
+      "right_link3 right_link5": 17.9521,
+      "right_link3 right_link6": 65.5184,
+      "right_link3 right_link6_bar": 81.6366,
+      "right_link3 right_link6_crank": 36.994,
+      "right_link3 right_link7": 69.8381,
+      "right_link3 world": 62.3802,
+      "right_link4 right_link6": 83.1,
+      "right_link4 right_link6_bar": 38.4821,
+      "right_link4 right_link6_crank": 27.0501,
+      "right_link4 right_link7": 102.0,
+      "right_link4 world": 120.9789,
+      "right_link5 right_link7": 19.0415,
+      "right_link5 world": 96.9665,
+      "right_link6 right_link6_crank": 26.8149,
+      "right_link6 world": 99.8408,
+      "right_link6_bar right_link7": 38.1829,
+      "right_link6_bar world": 148.5954,
+      "right_link6_crank right_link7": 45.8794,
+      "right_link6_crank world": 110.8406,
+      "right_link7 world": 100.861
+    },
+    "intersections": []
+  }
+}

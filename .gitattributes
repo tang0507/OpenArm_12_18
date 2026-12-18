@@ -1,0 +1,4 @@
+# Preserve the original archive checksums, including CRLF text files.
+OpenArm_Handoff/** -text
+OpenArm_Bare_QP_Self/** -text
+*.sh text eol=lf

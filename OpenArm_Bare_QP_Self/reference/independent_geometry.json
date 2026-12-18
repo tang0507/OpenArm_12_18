@@ -1,0 +1,30 @@
+{
+  "self_column_raw": {
+    "focus": "('5', 'world')",
+    "focus_min_mm": 0,
+    "minimum_mm": 0,
+    "convex_intersection_frames": 1,
+    "max_overestimate_mm": 0.00495
+  },
+  "self_column_qp": {
+    "focus": "('5', 'world')",
+    "focus_min_mm": 6.15,
+    "minimum_mm": 6.15,
+    "convex_intersection_frames": 0,
+    "max_overestimate_mm": 0.00482
+  },
+  "self_fold_raw": {
+    "focus": "('3', '5')",
+    "focus_min_mm": 0.88,
+    "minimum_mm": 0.88,
+    "convex_intersection_frames": 0,
+    "max_overestimate_mm": 0.00494
+  },
+  "self_fold_qp": {
+    "focus": "('3', '5')",
+    "focus_min_mm": 6.39,
+    "minimum_mm": 6.39,
+    "convex_intersection_frames": 0,
+    "max_overestimate_mm": 0.0049
+  }
+}

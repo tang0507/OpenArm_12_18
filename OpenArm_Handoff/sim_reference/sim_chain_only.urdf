@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="openarm_kinematics_reference_only">
+  <link name="world" />
+  <link name="body_link0" />
+  <joint name="body_world_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="world" />
+    <child link="body_link0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="0" effort="0" velocity="0" />
+  </joint>
+  <link name="right_link0" />
+  <joint name="right_body_link0_joint" type="fixed">
+    <origin xyz="0 -0.031 0.698" rpy="1.5708 0 0" />
+    <parent link="body_link0" />
+    <child link="right_link0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="0" effort="0" velocity="0" />
+  </joint>
+  <link name="right_link1" />
+  <joint name="right_joint_1" type="revolute">
+    <origin xyz="0 0 0.0625" rpy="0 0 0" />
+    <parent link="right_link0" />
+    <child link="right_link1" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.4435" upper="2.4435" effort="40" velocity="10.47" />
+    <dynamics damping="0" friction="0.491" />
+  </joint>
+  <link name="right_link2" />
+  <joint name="right_joint_2" type="revolute">
+    <origin xyz="-0.0301 0 0.06" rpy="1.57079632679 0 0" />
+    <parent link="right_link1" />
+    <child link="right_link2" />
+    <axis xyz="-1 0 0" />
+    <limit lower="-0.1745" upper="3.3161" effort="40" velocity="10.47" />
+    <dynamics damping="0" friction="0.54" />
+  </joint>
+  <link name="right_link3" />
+  <joint name="right_joint_3" type="revolute">
+    <origin xyz="0.0301 0 0.06625" rpy="0 0 0" />
+    <parent link="right_link2" />
+    <child link="right_link3" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.570796" upper="1.570796" effort="27" velocity="3.77" />
+    <dynamics damping="0" friction="0.379" />
+  </joint>
+  <link name="right_link4" />
+  <joint name="right_joint_4" type="revolute">
+    <origin xyz="-0 0.0315 0.15375" rpy="0 0 0" />
+    <parent link="right_link3" />
+    <child link="right_link4" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="2.443461" effort="27" velocity="3.77" />
+    <dynamics damping="0" friction="1.2" />
+  </joint>
+  <link name="right_link5" />
+  <joint name="right_joint_5" type="revolute">
+    <origin xyz="0 -0.0315 0.0955" rpy="0 0 0" />
+    <parent link="right_link4" />
+    <child link="right_link5" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.570796" upper="1.570796" effort="7" velocity="12.57" />
+    <dynamics damping="0" friction="0.109" />
+  </joint>
+  <link name="right_link6" />
+  <joint name="right_joint_6" type="revolute">
+    <origin xyz="0 0 0.1205" rpy="0 0 -1.5708" />
+    <parent link="right_link5" />
+    <child link="right_link6" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.22173" upper="0.785398" effort="7" velocity="12.57" />
+    <dynamics damping="0" friction="0.142" />
+  </joint>
+  <link name="right_link7" />
+  <joint name="right_joint_7" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_link6" />
+    <child link="right_link7" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.570796" upper="1.570796" effort="7" velocity="12.57" />
+    <dynamics damping="0" friction="0.119" />
+  </joint>
+</robot>

@@ -1,0 +1,11 @@
+# Local ROS 2 build products and build dependencies
+/openarm_ros2_ws/build/
+/openarm_ros2_ws/install/
+/openarm_ros2_ws/log/
+/openarm_ros2_ws/vendor/local/
+*.log
+__pycache__/
+*.py[cod]
+/.aws/
+/.codex/
+/.agents/

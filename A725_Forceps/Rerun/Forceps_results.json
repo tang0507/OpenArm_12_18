@@ -1,0 +1,54 @@
+[
+  {
+    "file": "A725_Forceps",
+    "physics_Hz": 600,
+    "hold_s": [
+      3.6,
+      4.7
+    ],
+    "mass_kg": 0.062,
+    "gravity_m_s2": 9.81,
+    "minimum_visual_bottom_clearance_mm": 29.581363558512464,
+    "settled_visual_bottom_mm": 0.053318099082645176,
+    "minimum_lift_from_settled_mm": 29.52804545942982,
+    "minimum_origin_rise_mm": 30.60591220855713,
+    "max_tilt_from_world_deg": 3.9435735826893272,
+    "tray_reaction_peak_hold_N": 0.0,
+    "tray_reaction_before_N": 0.6082169413566589,
+    "tray_reaction_last_0p2s_N": 0.6082106232643127,
+    "all_five_contact_fraction": 1.0,
+    "nail_pad_simultaneous_fraction": 1.0,
+    "force_threshold_N": 0.005,
+    "first_nail_s": 2.09,
+    "first_pad_s": 1.9716666666666667,
+    "tray_unloaded_s": 2.62,
+    "mean_normal_load_N_by_finger_F1_to_F5": {
+      "nail": [
+        0.6447790464819017,
+        0.33052042317221253,
+        0.7862007247619829,
+        0.5005016118930606,
+        0.5716625566524041
+      ],
+      "pad": [
+        0.0,
+        0.0,
+        0.0,
+        0.6490897564715801,
+        0.0
+      ]
+    },
+    "mean_upward_normal_N": 0.013027726760688288,
+    "mean_upward_friction_N": 0.5936744891813913,
+    "weight_N": 0.60822,
+    "other_contact_paths": [],
+    "max_fingertip_tray_N": 0.0,
+    "min_visual_fingertip_clearance_mm": 0.420699362394771,
+    "max_hand_loop_error_mm": 0.08990499895436559,
+    "max_hand_relative_translation_from_lift_mm": 1.6237545670206655,
+    "max_hand_relative_translation_during_hold_mm": 0.2299285322993373,
+    "max_IK_target_residual_mm": 0.0009823602299527203,
+    "max_dynamic_palm_error_mm": 1.2386706129555445,
+    "released_at_end": true
+  }
+]

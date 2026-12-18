@@ -1,0 +1,8 @@
+{
+  "description": "SIMULATION ONLY. metres, Z-up in world. test_surrogate_m is for the physics engine only. The surveyed center and wall locations are manually fixed assumptions. The virtual purple plane is only a limit on recovery.",
+  "test_surrogate_m": [-0.10775089555288872, -0.2541777108512333, 0.4942610812884337],
+  "surveyed_obstacle_m": [-0.10775089555288872, -0.2541777108512333, 0.4942610812884337],
+  "toward_wall": [-1, 0, 0],
+  "front_wall_m": [-0.14975089555287668, -0.2541777426466908, 0.4942610812884337],
+  "virtual_retreat_limit_m": [0.04143054198009152, -0.25417759791570815, 0.4942610812884337]
+}

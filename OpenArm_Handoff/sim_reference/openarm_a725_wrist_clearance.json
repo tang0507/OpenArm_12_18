@@ -1,0 +1,8 @@
+{
+  "method": "A725 coupling table with USD joint frames. Sampled link6 and link7 visual mesh distances to 25 moving finger bodies with J7 at zero. No self-collision or contact forces inferred.",
+  "motor_sample_degrees": "0 to 45 in steps of 1",
+  "minimum_gap_mm": 0.04825264941264461,
+  "at_motor_degrees": 0,
+  "moving_link": "f4_tip",
+  "wrist_mesh": "right_link7_sheet_metal_visual"
+}

@@ -1,0 +1,22 @@
+{
+  "stage": "OpenArm_A725_Right.usd",
+  "method": "Reopened flattened USD. Fitted the two visible seating planes, centre bores and four mounting holes in link7 coordinates. Sampled wrist bore at 13 cross sections along the pilot.",
+  "wrist_seat_z_mm": 49.10000041127205,
+  "palm_seat_z_mm": 49.10000001303851,
+  "signed_gap_mm": -3.982335385899205e-07,
+  "normal_dot_product": -0.9999999999999984,
+  "face_overlap_area_mm2": 1614.4998089362193,
+  "fitted_bore_offset_mm": 0.001489298059346957,
+  "pilot_insertion_mm": 1.5000000131605233,
+  "pilot_min_radial_clearance_sampled_mm": 0.15669662522310546,
+  "four_hole_axis_offsets_mm": [
+    0.014185142162705925,
+    0.021039125908284433,
+    0.019339399618831292,
+    0.01369702747565124
+  ],
+  "max_hole_axis_offset_mm": 0.021039125908284433,
+  "fixed_joint_anchor_mismatch_mm": 3.990822607990583e-07,
+  "wrist_collider_max_z_mm": 49.10001255161944,
+  "wrist_collider_count": 19
+}

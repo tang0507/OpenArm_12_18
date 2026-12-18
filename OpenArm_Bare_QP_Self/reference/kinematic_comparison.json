@@ -1,0 +1,56 @@
+{
+  "ik": {
+    "case": "unmapped",
+    "frame": 71,
+    "rank": 6,
+    "free_dimensions": 1,
+    "sample_q_rad": [
+      -0.26610010862350464,
+      0.4188653230667114,
+      4.952569724991918e-06,
+      0.698135256767273,
+      -6.168500021885848e-06,
+      4.5516952695834334e-07,
+      -1.8455881445333944e-07
+    ],
+    "dls_rad_s": [
+      0.016584019029506084,
+      0.00014767686553721567,
+      -0.003309664266907395,
+      -0.006312052995693394,
+      -0.0025225641179536375,
+      0.008785879763249403,
+      0.0023071481960106354
+    ],
+    "unconstrained_qp_rad_s": [
+      0.016584019029506077,
+      0.00014767686553717618,
+      -0.0033096642669072688,
+      -0.006312052995693383,
+      -0.0025225641179537624,
+      0.00878587976324941,
+      0.0023071481960106875
+    ],
+    "largest_difference_rad_s": 1.2620113287731272e-16,
+    "fixed_pose_projected_preference_rad_s": [
+      -1.0342923422614953e-08,
+      0.0019078556921646602,
+      -0.005296721747300398,
+      -1.4257823180449314e-17,
+      0.005283867458408291,
+      1.9124267083703705e-08,
+      -0.0019431863530606002
+    ],
+    "projection_norm_ratio": 0.018515834968309167,
+    "elbow_pivot_one_step_mm": 0.007594135251135306,
+    "flange_one_step_mm": 7.06898248979167e-07,
+    "flange_one_step_deg": 1.2074182697257333e-06,
+    "scope": "Local tangent estimate only. No physical force relief, path feasibility or safety claim."
+  },
+  "route": {
+    "frames": 285,
+    "frames_changed_over_1e_6_rad_s": 57,
+    "max_component_change_rad_s": 0.9049575356364308,
+    "scope": "Waypoint tracker vs recorded command including QP, limits and clipping. No camera."
+  }
+}

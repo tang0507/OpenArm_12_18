@@ -1,0 +1,39 @@
+{
+  "avoid_straight": {
+    "samples": 285,
+    "peak_N": 2.3391239643096924,
+    "last_20_mean_N": 0.0003618711300077848
+  },
+  "avoid_qp": {
+    "samples": 285,
+    "peak_N": 0.0,
+    "last_20_mean_N": 0.0
+  },
+  "unmapped": {
+    "samples": 185,
+    "peak_N": 1.1661934852600098,
+    "last_20_mean_N": 0.0,
+    "first_force_over_1uN_frame": 70,
+    "trigger_frame": 71,
+    "same_targets_as_empty_scene_through_trigger": true,
+    "reaction": "Torque-guided QP unload"
+  },
+  "wall_escape": {
+    "samples": 185,
+    "peak_N": 1.178083896636963,
+    "last_20_mean_N": 0.0,
+    "first_force_over_1uN_frame": 70,
+    "trigger_frame": 71,
+    "same_targets_as_empty_scene_through_trigger": true,
+    "reaction": "Torque-guided QP unload"
+  },
+  "wall_blocked": {
+    "samples": 185,
+    "peak_N": 1.177975058555603,
+    "last_20_mean_N": 0.29310950040817263,
+    "first_force_over_1uN_frame": 70,
+    "trigger_frame": 71,
+    "same_targets_as_empty_scene_through_trigger": true,
+    "reaction": "Protective hold"
+  }
+}

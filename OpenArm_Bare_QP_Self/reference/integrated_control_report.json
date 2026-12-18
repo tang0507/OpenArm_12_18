@@ -1,0 +1,375 @@
+{
+  "source_sha256": "35bcf5cc4ae0cd895a5261c0a870571404abe62cf2868ff4c5108423f6e45e8b",
+  "layout_sha256": "a338d0c74b5783d7ad6151f9fff2d9f37f5b3c2ab1e550197ad0b41ad7f7ec9c",
+  "model": "OpenArm v2 right arm only / no end effector",
+  "joints": [
+    "right_joint_1",
+    "right_joint_2",
+    "right_joint_3",
+    "right_joint_4",
+    "right_joint_5",
+    "right_joint_6",
+    "right_joint_7"
+  ],
+  "dt": 0.016666666666666666,
+  "force_links": [
+    "right_link1",
+    "right_link2",
+    "right_link3",
+    "right_link4",
+    "right_link5",
+    "right_link6",
+    "right_link6_bar",
+    "right_link6_crank",
+    "right_link7"
+  ],
+  "waypoint_rad": [
+    -0.635,
+    -0.17450000187045686,
+    0.0,
+    0.04813170079773177,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "model_sha256": "db3c96582b2959a062401f0b72220b4adc1af13e4e56c416abfb2a5dfd1a1cdd",
+  "fixture_center_m": [
+    -0.10775089555288872,
+    -0.2541777108512333,
+    0.4942610812884337
+  ],
+  "front_wall_m": [
+    -0.14975089555287668,
+    -0.2541777426466908,
+    0.4942610812884337
+  ],
+  "wall_normal": [
+    1.0,
+    -0.0,
+    -0.0
+  ],
+  "modeled_arm": [
+    "right_link1",
+    "right_link2",
+    "right_link3",
+    "right_link4",
+    "right_link5",
+    "right_link6",
+    "right_link7"
+  ],
+  "avoid_route_preview_min_m": 0.023772978533818767,
+  "scene": "Isaac Sim rigid-body surrogate with compliant contact. Gravity disabled.",
+  "occlusion_injection": "No camera. Only avoid_qp reads a static obstacle map. No test capsule pose or contact force is used for feedback.",
+  "blocked_case": "Fixed virtual restriction for recovery only (purple), no physical rear wall.",
+  "cases": {
+    "avoid_straight": {
+      "self_contact_frames": 0,
+      "min_self_bound_m": 0.011087235684053365,
+      "frame_count": 285,
+      "steps_per_sample": 1,
+      "peak_link": "right_link3",
+      "peak_arm_force_n": 2.3391239643096924,
+      "peak_wall_force_n": 0.0,
+      "frames_over_half_n": 3,
+      "first_contact": 66,
+      "trigger_frame": null,
+      "final_mean_force_n": 0.0003618711300077848,
+      "unload_commanded": false,
+      "protective_hold": false,
+      "minimum_modeled_distance_m": null,
+      "final_joint_error_to_avoid_goal_deg": 0.0006302159250005841
+    },
+    "avoid_qp": {
+      "self_contact_frames": 0,
+      "min_self_bound_m": 0.010641883366776206,
+      "frame_count": 285,
+      "steps_per_sample": 1,
+      "peak_link": null,
+      "peak_arm_force_n": 0.0,
+      "peak_wall_force_n": 0.0,
+      "frames_over_half_n": 0,
+      "first_contact": null,
+      "trigger_frame": null,
+      "final_mean_force_n": 0.0,
+      "unload_commanded": false,
+      "protective_hold": false,
+      "minimum_modeled_distance_m": 0.023772976863682294,
+      "final_joint_error_to_avoid_goal_deg": 0.006908296857079966
+    },
+    "unmapped": {
+      "self_contact_frames": 0,
+      "min_self_bound_m": 0.011086612760420334,
+      "frame_count": 185,
+      "steps_per_sample": 1,
+      "peak_link": "right_link3",
+      "peak_arm_force_n": 1.1661934852600098,
+      "peak_wall_force_n": 0.0,
+      "frames_over_half_n": 2,
+      "first_contact": 70,
+      "trigger_frame": 71,
+      "final_mean_force_n": 0.0,
+      "unload_commanded": true,
+      "protective_hold": false,
+      "minimum_modeled_distance_m": null,
+      "final_joint_error_to_avoid_goal_deg": null,
+      "best_link": "right_link4",
+      "unique_link": false,
+      "candidate_consensus": true,
+      "best_relative_error": 0.032149069609776725,
+      "min_cosine": 0.6930949904230315,
+      "unload_direction_joint": [
+        0.9996564472912234,
+        0.00954014367027349,
+        -0.024325540008771112,
+        -0.0020553654276166404,
+        4.591090936589008e-05,
+        -9.639106001830081e-05,
+        -7.228438758651849e-05
+      ]
+    },
+    "wall_escape": {
+      "self_contact_frames": 0,
+      "min_self_bound_m": 0.011086601432250643,
+      "frame_count": 185,
+      "steps_per_sample": 1,
+      "peak_link": "right_link3",
+      "peak_arm_force_n": 1.178083896636963,
+      "peak_wall_force_n": 2.0913190841674805,
+      "frames_over_half_n": 2,
+      "first_contact": 70,
+      "trigger_frame": 71,
+      "final_mean_force_n": 0.0,
+      "unload_commanded": true,
+      "protective_hold": false,
+      "minimum_modeled_distance_m": 0.031000242079764262,
+      "final_joint_error_to_avoid_goal_deg": null,
+      "best_link": "right_link4",
+      "unique_link": false,
+      "candidate_consensus": true,
+      "best_relative_error": 0.031869060911328545,
+      "min_cosine": 0.6811833422509274,
+      "unload_direction_joint": [
+        0.9996790675314922,
+        0.007638395333710579,
+        -0.02355049627708743,
+        -0.005349961112456071,
+        -1.9041694780060967e-05,
+        -0.0004071529335794579,
+        -5.25470526222246e-05
+      ]
+    },
+    "wall_blocked": {
+      "self_contact_frames": 0,
+      "min_self_bound_m": 0.011086672394359834,
+      "frame_count": 185,
+      "steps_per_sample": 1,
+      "peak_link": "right_link3",
+      "peak_arm_force_n": 1.177975058555603,
+      "peak_wall_force_n": 2.1824846267700195,
+      "frames_over_half_n": 7,
+      "first_contact": 70,
+      "trigger_frame": 71,
+      "final_mean_force_n": 0.29310950040817263,
+      "unload_commanded": false,
+      "protective_hold": true,
+      "minimum_modeled_distance_m": 4.146060086918091e-08,
+      "final_joint_error_to_avoid_goal_deg": null,
+      "best_link": "right_link4",
+      "unique_link": false,
+      "candidate_consensus": true,
+      "best_relative_error": 0.03187844485174522,
+      "min_cosine": 0.6810958067576519,
+      "unload_direction_joint": [
+        0.999681132879376,
+        0.007429793319677734,
+        -0.02352353528615499,
+        -0.005376456419270951,
+        -1.697132908256999e-05,
+        -0.000405974667744893,
+        -5.134968252820614e-05
+      ]
+    }
+  },
+  "rear_boundary_m": [
+    0.04143054198009152,
+    -0.25417759791570815,
+    0.4942610812884337
+  ],
+  "spheres": {
+    "right_link1": {
+      "centers": [
+        [
+          -0.004300000168052303,
+          0.00039999135408180786,
+          0.0454299647104367
+        ],
+        [
+          -0.004300000168052303,
+          0.00039999135408180786,
+          0.0492099907001722
+        ],
+        [
+          -0.004300000168052303,
+          0.00039999135408180786,
+          0.0529900166899077
+        ],
+        [
+          -0.004300000168052303,
+          0.00039999135408180786,
+          0.0567700426796432
+        ]
+      ],
+      "radius": 0.07690147716948205
+    },
+    "right_link2": {
+      "centers": [
+        [
+          0.023499999246311125,
+          -0.0011999910381720429,
+          0.003114921380714064
+        ],
+        [
+          0.023499999246311125,
+          -0.0011999910381720429,
+          0.007004942962314483
+        ],
+        [
+          0.023499999246311125,
+          -0.0011999910381720429,
+          0.010894964543914903
+        ],
+        [
+          0.023499999246311125,
+          -0.0011999910381720429,
+          0.01478498612551532
+        ]
+      ],
+      "radius": 0.06813419440143599
+    },
+    "right_link3": {
+      "centers": [
+        [
+          0.00010000047925811176,
+          -0.0054499915721319715,
+          0.05887674827373297
+        ],
+        [
+          0.00010000047925811176,
+          -0.0054499915721319715,
+          0.08139222896390681
+        ],
+        [
+          0.00010000047925811176,
+          -0.0054499915721319715,
+          0.10390770965408064
+        ],
+        [
+          0.00010000047925811176,
+          -0.0054499915721319715,
+          0.12642319034425448
+        ]
+      ],
+      "radius": 0.0594769934608534
+    },
+    "right_link4": {
+      "centers": [
+        [
+          -0.0010500015174577798,
+          -0.0326500002993265,
+          0.0273499716742727
+        ],
+        [
+          -0.0010500015174577798,
+          -0.0326500002993265,
+          0.03151665838540318
+        ],
+        [
+          -0.0010500015174577798,
+          -0.0326500002993265,
+          0.035683345096533654
+        ],
+        [
+          -0.0010500015174577798,
+          -0.0326500002993265,
+          0.03985003180766413
+        ]
+      ],
+      "radius": 0.060283380567299566
+    },
+    "right_link5": {
+      "centers": [
+        [
+          0.00020000031349121442,
+          -0.007599908832202313,
+          0.05682740095959732
+        ],
+        [
+          0.00020000031349121442,
+          -0.007599908832202313,
+          0.061942482342098724
+        ],
+        [
+          0.00020000031349121442,
+          -0.007599908832202313,
+          0.06705756372460013
+        ],
+        [
+          0.00020000031349121442,
+          -0.007599908832202313,
+          0.07217264510710153
+        ]
+      ],
+      "radius": 0.05792767340702548
+    },
+    "right_link6": {
+      "centers": [
+        [
+          -0.0025500513040872946,
+          -0.008050000263040763,
+          4.999950843133372e-05
+        ],
+        [
+          -5.001833995153804e-05,
+          -0.008050000263040763,
+          4.999950843133372e-05
+        ],
+        [
+          0.0024500146241842186,
+          -0.008050000263040763,
+          4.999950843133372e-05
+        ],
+        [
+          0.004950047588319975,
+          -0.008050000263040763,
+          4.999950843133372e-05
+        ]
+      ],
+      "radius": 0.05479310804742712
+    },
+    "right_link7": {
+      "centers": [
+        [
+          0.0010999999940395164,
+          0.0031999992206692644,
+          0.012249978793707355
+        ],
+        [
+          0.0010999999940395164,
+          0.0031999992206692644,
+          0.01448332660332222
+        ],
+        [
+          0.0010999999940395164,
+          0.0031999992206692644,
+          0.016716674412937085
+        ],
+        [
+          0.0010999999940395164,
+          0.0031999992206692644,
+          0.01895002222255195
+        ]
+      ],
+      "radius": 0.04502867725152532
+    }
+  }
+}
