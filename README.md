@@ -1,4 +1,6 @@
-# OpenArm 右臂與 A725｜RViz2 和 Isaac Sim 逆運動學練習
+# OpenArm 雙臂與 A725｜RViz2 和 Isaac Sim 逆運動學練習
+
+想追蹤掌心目標如何變成七軸動作，請看[通訊架構](通訊架構.md)，內含 Isaac Sim 與 ROS 2 流程圖、各介面的收發對象及實機接入建議。
 
 ## 第一次從 GitHub 下載
 
@@ -11,18 +13,32 @@ cd ~/OpenArm
 
 若已用一般 `git clone` 下載，請在儲存庫根目錄執行 `git submodule update --init --recursive` 補齊相依套件。GitHub 的 Download ZIP 不含子模組內容。
 
-## RViz2 虛擬右臂
+## Isaac Sim 與 RViz2 即時控制
 
-在已安裝 ROS 2 Humble、ros2_control、ros2_controllers、RViz2、Interactive Markers、Xacro、PyKDL、NumPy 與 colcon 的 Ubuntu 22.04 上，首次下載後先編譯。
+在已安裝 ROS 2 Humble、ros2_control、ros2_controllers、RViz2、Interactive Markers、Xacro、PyKDL、NumPy、Bullet（Ubuntu 套件 `libbullet-dev`）與 colcon 的 Ubuntu 22.04 上，首次下載後先編譯。
 
 ```bash
 cd ~/OpenArm
 ./openarm_ros2_ws/build.sh
 ./rviz_ik.sh check
-./rviz_ik.sh start
+./rviz_ik.sh isaac
 ```
 
-滑鼠拖曳和座標輸入請參閱[實機操作筆記](實機操作筆記.md)。這個示範使用虛擬硬體和交接包的 DLS 求解器。另附[裸臂 QP 與自碰撞範例](OpenArm_Bare_QP_Self/README.md)。
+本機使用 Isaac Sim 6.0.1。等終端機出現 `PhysX ready`，在 RViz 選 **Interact** 拖曳任一臂的箭頭，或在另一個終端機送出世界座標（mm）。
+
+```bash
+cd ~/OpenArm
+./rviz_ik.sh target 357 -380 522.8
+./rviz_ik.sh tcp
+```
+
+左手請用 `./rviz_ik.sh left target 0.2 151.35 243.4` 抬高 30 mm，停穩後用 `./rviz_ik.sh left pose` 讀取位置和姿態。右手可加 `right` 或省略。兩臂分開下令，送出前會一起檢查兩臂路徑。若 RViz 顯示 `Collision`，請改選中間位置再試。詳見[左手教學](左手教學.md)。
+
+右手也可用 `./rviz_ik.sh target 0.2 -152.348 244.4 -90 0 90` 指定 XYZ（毫米）及 Roll、Pitch、Yaw（度），停穩後用 `./rviz_ik.sh pose` 讀取實際模擬位姿。
+
+原廠雙指夾爪固定，預設雙臂下垂。只輸入 XYZ 或拖曳時，左右臂使用交接包的運動學與只求 XYZ 的加權 DLS，手腕朝向可變。建議先將夾爪下方的藍色箭頭往上拖，再水平移動。舊起點與固定朝向可用 `./rviz_ik.sh isaac-fixed`。RViz 依 Isaac 模擬的實際關節狀態更新。`start` 也會開啟連動模式。舊版獨立 RViz 測試請明確使用 `./rviz_ik.sh mock`。完整操作、環境和驗收指令請參閱[實機操作筆記](實機操作筆記.md)。
+
+另附[裸臂 QP 與自碰撞範例](OpenArm_Bare_QP_Self/README.md)。下方為獨立的五指抓取實驗，操作即時連動時可略過。
 
 ## Isaac Sim 夾取練習
 

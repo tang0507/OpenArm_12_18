@@ -15,7 +15,9 @@ def generate_launch_description():
     pkg = 'openarm_custom_ik'
     config = Path(get_package_share_directory(pkg))/'config'
     sys.path.insert(0, str(Path(get_package_prefix(pkg))/'lib'/pkg))
-    from model import mock_robot
+    from model import mock_robot, exclusive_demo
+    global demo_lock
+    demo_lock = exclusive_demo()
     robot, limits = mock_robot()
     description = ParameterValue(ET.tostring(robot, encoding='unicode'), value_type=str)
     ns = 'openarm_demo'

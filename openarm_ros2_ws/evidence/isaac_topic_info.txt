@@ -1,0 +1,71 @@
+/openarm_demo/joint_states
+Type: sensor_msgs/msg/JointState
+Publisher count: 1
+Node name: isaac_openarm_adapter
+Node namespace: /openarm_demo
+Endpoint type: PUBLISHER
+Subscription count: 2
+Node name: robot_state_publisher
+Node namespace: /openarm_demo
+Endpoint type: SUBSCRIPTION
+Node name: palm_ik
+Node namespace: /openarm_demo
+Endpoint type: SUBSCRIPTION
+/openarm_demo/right_joint_trajectory_controller/joint_trajectory
+Type: trajectory_msgs/msg/JointTrajectory
+Publisher count: 1
+Node name: palm_ik
+Node namespace: /openarm_demo
+Endpoint type: PUBLISHER
+Subscription count: 1
+Node name: isaac_openarm_adapter
+Node namespace: /openarm_demo
+Endpoint type: SUBSCRIPTION
+/tf
+Type: tf2_msgs/msg/TFMessage
+Publisher count: 1
+Node name: robot_state_publisher
+Node namespace: /openarm_demo
+Endpoint type: PUBLISHER
+Subscription count: 2
+Node name: transform_listener_impl_5ef3001c3000
+Node namespace: /
+Endpoint type: SUBSCRIPTION
+Node name: transform_listener_impl_5ef3002c1b00
+Node namespace: /
+Endpoint type: SUBSCRIPTION
+/tf_static
+Type: tf2_msgs/msg/TFMessage
+Publisher count: 1
+Node name: robot_state_publisher
+Node namespace: /openarm_demo
+Endpoint type: PUBLISHER
+Subscription count: 2
+Node name: transform_listener_impl_5ef3001c3000
+Node namespace: /
+Endpoint type: SUBSCRIPTION
+Node name: transform_listener_impl_5ef3002c1b00
+Node namespace: /
+Endpoint type: SUBSCRIPTION
+/clock
+Type: rosgraph_msgs/msg/Clock
+Publisher count: 1
+Node name: isaac_openarm_adapter
+Node namespace: /openarm_demo
+Endpoint type: PUBLISHER
+Subscription count: 5
+Node name: robot_state_publisher
+Node namespace: /openarm_demo
+Endpoint type: SUBSCRIPTION
+Node name: palm_ik
+Node namespace: /openarm_demo
+Endpoint type: SUBSCRIPTION
+Node name: openarm_ik_view
+Node namespace: /
+Endpoint type: SUBSCRIPTION
+Node name: transform_listener_impl_5ef3001c3000
+Node namespace: /
+Endpoint type: SUBSCRIPTION
+Node name: transform_listener_impl_5ef3002c1b00
+Node namespace: /
+Endpoint type: SUBSCRIPTION

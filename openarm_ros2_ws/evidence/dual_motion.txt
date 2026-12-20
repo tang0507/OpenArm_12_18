@@ -1,0 +1,48 @@
+Verified sole Isaac state and clock source
+Initial status RIGHT
+Palm(mm):0.2,-152.3,214.4
+RPY(deg):-90.0,-0.0,90.0
+Error:0.000mm
+a725_palm_reference PhysX mm [ 2.0004000e-01 -1.5235008e+02  2.1440011e+02] TF mm [ 2.0000e-01 -1.5235e+02  2.1440e+02]
+left_palm_reference PhysX mm [2.0013000e-01 1.5135005e+02 2.1340010e+02] TF mm [2.0000e-01 1.5135e+02 2.1340e+02]
+a725_palm_reference PhysX mm [ 2.0037000e-01 -1.5234961e+02  2.4438299e+02] TF mm [ 2.0041000e-01 -1.5234958e+02  2.4438321e+02]
+Drag from straight down reached
+a725_palm_reference PhysX mm [ 2.0052000e-01 -1.5234967e+02  2.4439732e+02] TF mm [ 2.0039000e-01 -1.5234960e+02  2.4439738e+02]
+PhysX and TF reached RPY (-90, 0, 90)
+a725_palm_reference PhysX mm [ 1.9949000e-01 -1.5234862e+02  2.4439981e+02] TF mm [ 1.9971000e-01 -1.5234903e+02  2.4440041e+02]
+PhysX and TF reached RPY (-85, 5, 95)
+a725_palm_reference PhysX mm [ 2.0021000e-01 -1.5234962e+02  2.4440102e+02] TF mm [ 2.0009000e-01 -1.5234956e+02  2.4440111e+02]
+Incompatible pose rejected without XYZ fallback
+a725_palm_reference PhysX mm [ 351.99306 -379.99488  522.78593] TF mm [ 351.99312 -379.99466  522.78581]
+Reached 352.0
+a725_palm_reference PhysX mm [ 356.98971 -379.99815  522.80263] TF mm [ 356.98971 -379.99798  522.80249]
+Reached 357.0
+a725_palm_reference PhysX mm [ 357.00158 -380.00313  532.78569] TF mm [ 357.00157 -380.00291  532.78556]
+Drag feedback reached
+a725_palm_reference PhysX mm [ 357.00025 -380.00135  532.79786] TF mm [ 357.00025 -380.00111  532.7977 ]
+Unreachable point rejected
+a725_palm_reference PhysX mm [ 2.0255000e-01 -1.5236193e+02  2.1440005e+02] TF mm [ 2.0246000e-01 -1.5236186e+02  2.1439997e+02]
+Returned to start
+left_palm_reference PhysX mm [2.0044000e-01 1.5135150e+02 2.4338316e+02] TF mm [2.0040000e-01 1.5135149e+02 2.4338321e+02]
+left_palm_reference PhysX mm [2.0041000e-01 1.5135086e+02 2.4339794e+02] TF mm [2.0018000e-01 1.5135089e+02 2.4339793e+02]
+left_palm_reference PhysX mm [ 10.18445 151.35173 243.40158] TF mm [ 10.18444 151.35173 243.40153]
+Left XYZ, RPY, drag and unreachable goal passed with right held
+a725_palm_reference PhysX mm [ 2.0004000e-01 -1.5235008e+02  2.1440011e+02] TF mm [ 2.0000e-01 -1.5235e+02  2.1440e+02]
+a725_palm_reference PhysX mm [ 2.0004000e-01 -1.5235008e+02  2.1440011e+02] TF mm [ 2.0000e-01 -1.5235e+02  2.1440e+02]
+a725_palm_reference PhysX mm [ 2.0004000e-01 -1.5235008e+02  2.1440011e+02] TF mm [ 2.0000e-01 -1.5235e+02  2.1440e+02]
+left_palm_reference PhysX mm [2.1048000e-01 1.5135149e+02 2.1339996e+02] TF mm [2.1052000e-01 1.5135141e+02 2.1339994e+02]
+a725_palm_reference PhysX mm [ 2.0098000e-01 -1.5234957e+02  2.7438809e+02] TF mm [ 2.0096000e-01 -1.5234948e+02  2.7438820e+02]
+left_palm_reference PhysX mm [2.0001000e-01 1.5135147e+02 2.7339979e+02] TF mm [1.9992000e-01 1.5135156e+02 2.7339988e+02]
+Overlapping left then right passed
+a725_palm_reference PhysX mm [ 2.1191000e-01 -1.5235039e+02  2.1440011e+02] TF mm [ 2.0676000e-01 -1.5235018e+02  2.1440005e+02]
+a725_palm_reference PhysX mm [ 2.1191000e-01 -1.5235039e+02  2.1440011e+02] TF mm [ 2.0676000e-01 -1.5235018e+02  2.1440005e+02]
+a725_palm_reference PhysX mm [ 2.1191000e-01 -1.5235039e+02  2.1440011e+02] TF mm [ 2.0676000e-01 -1.5235018e+02  2.1440005e+02]
+left_palm_reference PhysX mm [2.1201000e-01 1.5135045e+02 2.1340018e+02] TF mm [2.1195000e-01 1.5135034e+02 2.1340012e+02]
+a725_palm_reference PhysX mm [ 2.0106000e-01 -1.5234954e+02  2.7438829e+02] TF mm [ 2.0090000e-01 -1.5234948e+02  2.7438834e+02]
+left_palm_reference PhysX mm [2.0106000e-01 1.5135141e+02 2.7338816e+02] TF mm [2.0099000e-01 1.5135144e+02 2.7338821e+02]
+Overlapping right then left passed
+a725_palm_reference PhysX mm [ 2.0685000e-01 -1.5235029e+02  2.1440001e+02] TF mm [ 2.0678000e-01 -1.5235018e+02  2.1440005e+02]
+a725_palm_reference PhysX mm [ 2.0685000e-01 -1.5235029e+02  2.1440001e+02] TF mm [ 2.0678000e-01 -1.5235018e+02  2.1440005e+02]
+a725_palm_reference PhysX mm [ 2.0685000e-01 -1.5235029e+02  2.1440001e+02] TF mm [ 2.0678000e-01 -1.5235018e+02  2.1440005e+02]
+left_palm_reference PhysX mm [2.1193000e-01 1.5135035e+02 2.1340018e+02] TF mm [2.1190000e-01 1.5135034e+02 2.1340012e+02]
+Dual arms returned to start
