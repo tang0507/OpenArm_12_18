@@ -1,5 +1,6 @@
 """Check the running virtual demo's marker, topics, controller feedback and TF."""
 import sys
+from phase15.home import right as home, left as left_home, point, folder
 import time
 
 import numpy as np
@@ -104,11 +105,9 @@ if isaac:
     assert 'controller_manager' not in node.get_node_names()
     print('Verified sole Isaac state and clock source', flush=True)
 print('Initial status', logs[-1], flush=True)
-home = np.array([.2, -152.348, 214.4])
 if isaac:
-    left_home = np.array([.2, 151.35, 213.4])
     initial_counts = len(commands), len(left_commands)
-    left_target.publish(Point(x=.2, y=151.35, z=213.4))
+    left_target.publish(point(left_home))
     target.publish(Point(x=home[0], y=home[1], z=home[2]))
     # Already at zero on a fresh launch: the original states can arrive before
     # the two home commands. Observe both before measuring arm independence.
@@ -119,11 +118,12 @@ if isaac:
     lift = Feedback(marker_name='palm', event_type=Feedback.POSE_UPDATE)
     lift.header.frame_id = 'world'
     lift.pose.orientation.w = 1.
-    lift.pose.position = Point(x=.0002, y=-.152348, z=.2444)
+    lift.pose.position = point(home,30,meters=True)
     samples.clear()
+    mouse.publish(Feedback(marker_name='palm', event_type=Feedback.MOUSE_DOWN))
     mouse.publish(lift)
     wait_for(lambda: reached(home + [0, 0, 30.]))
-    assert any(215. < v[2] < 243. for v in samples), 'No lift from extension'
+    assert any(1. < v[2]-home[2] < 29. for v in samples), 'No lift from extension'
     print('Drag from straight down reached', flush=True)
     for rpy in [(-90, 0, 90), (-85, 5, 95)]:
         msg = PoseStamped()
@@ -138,7 +138,7 @@ if isaac:
         wait_for(lambda: reached(home + [0, 0, 30.], desired))
         print('PhysX and TF reached RPY', rpy, flush=True)
     count = len(commands)
-    msg.pose.position.z = .2144
+    msg.pose.position.z = home[2]/1000
     o.x, o.y, o.z, o.w = kdl.Rotation.RPY(0., 0., -np.pi/2).GetQuaternion()
     pose_target.publish(msg)
     wait_for(lambda: 'Pose IK failed' in logs[-1])
@@ -181,17 +181,18 @@ if isaac:
     assert len(left_commands) == left_before
     right_before, start = len(commands), len(states)
     left_lift = left_home + [0, 0, 30.]
-    left_target.publish(Point(x=.2, y=151.35, z=243.4))
+    left_target.publish(point(left_home,30))
     wait_for(lambda: reached(left_lift, left=True))
     msg = PoseStamped()
     msg.header.frame_id = 'world'
-    msg.pose.position = Point(x=.0002, y=.15135, z=.2434)
+    msg.pose.position = point(left_home,30,meters=True)
     desired = kdl.Rotation.RPY(*np.deg2rad([85., 5., -95.]))
     o = msg.pose.orientation
     o.x, o.y, o.z, o.w = desired.GetQuaternion()
     left_pose_target.publish(msg)
     wait_for(lambda: reached(left_lift, desired, left=True))
-    feedback.pose.position = Point(x=.0102, y=.15135, z=.2434)
+    feedback.pose.position = point(left_home,30,10,True)
+    left_mouse.publish(Feedback(marker_name='palm', event_type=Feedback.MOUSE_DOWN))
     left_mouse.publish(feedback)
     wait_for(lambda: reached(left_lift + [10., 0., 0.], left=True))
     count = len(left_commands)
@@ -203,12 +204,12 @@ if isaac:
 
     # Start the second command during the first trajectory, in both orders.
     for first, second in [('left', 'right'), ('right', 'left')]:
-        left_target.publish(Point(x=.2, y=151.35, z=213.4))
-        target.publish(Point(x=.2, y=-152.348, z=214.4))
+        left_target.publish(point(left_home))
+        target.publish(point(home))
         wait_for(lambda: np.max(np.abs(states[-1].position)) < .001 and
                  reached(home) and reached(left_home, left=True))
-        goals = {'left': (left_target, Point(x=.2, y=151.35, z=273.4)),
-                 'right': (target, Point(x=.2, y=-152.348, z=274.4))}
+        goals = {'left': (left_target, point(left_home,60)),
+                 'right': (target, point(home,60))}
         goals[first][0].publish(goals[first][1])
         wait_for(lambda: .12 < max_angle(first, states[-1]) < .6)
         goals[second][0].publish(goals[second][1])
@@ -219,8 +220,8 @@ if isaac:
     for side, history in [('left', left_commands), ('right', commands)]:
         assert all(list(c.joint_names) == [f'openarm_{side}_joint{i}' for i in range(1, 8)]
                    for c in history)
-    left_target.publish(Point(x=.2, y=151.35, z=213.4))
-    target.publish(Point(x=.2, y=-152.348, z=214.4))
+    left_target.publish(point(left_home))
+    target.publish(point(home))
     wait_for(lambda: np.max(np.abs(states[-1].position)) < .001 and
              reached(home) and reached(left_home, left=True))
     print('Dual arms returned to start', flush=True)
@@ -230,6 +231,7 @@ if isaac:
     target.publish(Point(x=0., y=0., z=300.))
     wait_for(lambda: 'Collision' in logs[-1] and 'body_link0' in logs[-1])
     feedback.pose.position = Point(x=0., y=0., z=.299)
+    left_mouse.publish(Feedback(marker_name='palm', event_type=Feedback.MOUSE_DOWN))
     left_mouse.publish(feedback)
     wait_for(lambda: 'Collision' in left_logs[-1] and 'body_link0' in left_logs[-1])
     assert counts == (len(commands), len(left_commands))
@@ -246,7 +248,7 @@ if isaac:
     wait_for(lambda: reached([250., 0., 400.]))
     assert len(left_commands) == left_count and max_angle('left', states[-1]) < .001
     print('Opposing target rejected while right reached its goal', flush=True)
-    target.publish(Point(x=.2, y=-152.348, z=214.4))
+    target.publish(point(home))
     wait_for(lambda: np.max(np.abs(states[-1].position)) < .001 and reached(home))
     print('Recovered after collision rejection', flush=True)
 node.destroy_node()

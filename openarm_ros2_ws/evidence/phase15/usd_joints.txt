@@ -1,0 +1,196 @@
+openarm_left_joint1
+
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </OpenArm/Geometry/world>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_left_link1>
+            point3f physics:localPos0 = (0.00015524484, 0.094034106, 0.6888354)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -200.00238
+            float physics:upperLimit = 80.0021
+            custom float urdf:limit:effort = 40
+            custom float urdf:limit:velocity = 16.755
+        
+openarm_left_joint2
+
+            uniform token physics:axis = "X"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_left_link1>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2>
+            point3f physics:localPos0 = (0, 0.06, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, 0, -1, 0)
+            quatf physics:localRot1 = (0, 0, -1, 0)
+            float physics:lowerLimit = -189.99854
+            float physics:upperLimit = 9.999832
+            custom float urdf:limit:effort = 40
+            custom float urdf:limit:velocity = 16.755
+        
+openarm_left_joint3
+
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2/openarm_left_link3>
+            point3f physics:localPos0 = (0, 0, -0.06625)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -90.00021
+            float physics:upperLimit = 90.00021
+            custom float urdf:limit:effort = 27
+            custom float urdf:limit:velocity = 5.4454
+        
+openarm_left_joint4
+
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2/openarm_left_link3>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2/openarm_left_link3/openarm_left_link4>
+            point3f physics:localPos0 = (0, 0, -0.15375)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 140.00224
+            custom float urdf:limit:effort = 27
+            custom float urdf:limit:velocity = 5.4454
+        
+openarm_left_joint5
+
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2/openarm_left_link3/openarm_left_link4>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2/openarm_left_link3/openarm_left_link4/openarm_left_link5>
+            point3f physics:localPos0 = (0, 0, -0.0955)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -90.00021
+            float physics:upperLimit = 90.00021
+            custom float urdf:limit:effort = 7
+            custom float urdf:limit:velocity = 20.944
+        
+openarm_left_joint6
+
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2/openarm_left_link3/openarm_left_link4/openarm_left_link5>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2/openarm_left_link3/openarm_left_link4/openarm_left_link5/openarm_left_link6>
+            point3f physics:localPos0 = (0, 0, -0.1205)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -45.000107
+            float physics:upperLimit = 45.000107
+            custom float urdf:limit:effort = 7
+            custom float urdf:limit:velocity = 20.944
+        
+openarm_left_joint7
+
+            uniform token physics:axis = "X"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2/openarm_left_link3/openarm_left_link4/openarm_left_link5/openarm_left_link6>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_left_link1/openarm_left_link2/openarm_left_link3/openarm_left_link4/openarm_left_link5/openarm_left_link6/openarm_left_ee_base_link>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -90.00021
+            float physics:upperLimit = 90.00021
+            custom float urdf:limit:effort = 7
+            custom float urdf:limit:velocity = 20.944
+        
+openarm_right_joint1
+
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </OpenArm/Geometry/world>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_right_link1>
+            point3f physics:localPos0 = (0, -0.0925, 0.689)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -80.0021
+            float physics:upperLimit = 200.00238
+            custom float urdf:limit:effort = 40
+            custom float urdf:limit:velocity = 16.755
+        
+openarm_right_joint2
+
+            uniform token physics:axis = "X"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_right_link1>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2>
+            point3f physics:localPos0 = (0, -0.06, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, 0, -1, 0)
+            quatf physics:localRot1 = (0, 0, -1, 0)
+            float physics:lowerLimit = -9.999832
+            float physics:upperLimit = 189.99854
+            custom float urdf:limit:effort = 40
+            custom float urdf:limit:velocity = 16.755
+        
+openarm_right_joint3
+
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2/openarm_right_link3>
+            point3f physics:localPos0 = (0, 0, -0.06625)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -90.00021
+            float physics:upperLimit = 90.00021
+            custom float urdf:limit:effort = 27
+            custom float urdf:limit:velocity = 5.4454
+        
+openarm_right_joint4
+
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2/openarm_right_link3>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2/openarm_right_link3/openarm_right_link4>
+            point3f physics:localPos0 = (0, 0, -0.15375)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 140.00224
+            custom float urdf:limit:effort = 27
+            custom float urdf:limit:velocity = 5.4454
+        
+openarm_right_joint5
+
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2/openarm_right_link3/openarm_right_link4>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2/openarm_right_link3/openarm_right_link4/openarm_right_link5>
+            point3f physics:localPos0 = (0, 0, -0.0955)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -90.00021
+            float physics:upperLimit = 90.00021
+            custom float urdf:limit:effort = 7
+            custom float urdf:limit:velocity = 20.944
+        
+openarm_right_joint6
+
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2/openarm_right_link3/openarm_right_link4/openarm_right_link5>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2/openarm_right_link3/openarm_right_link4/openarm_right_link5/openarm_right_link6>
+            point3f physics:localPos0 = (0, 0, -0.1205)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -45.000107
+            float physics:upperLimit = 45.000107
+            custom float urdf:limit:effort = 7
+            custom float urdf:limit:velocity = 20.944
+        
+openarm_right_joint7
+
+            uniform token physics:axis = "X"
+            rel physics:body0 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2/openarm_right_link3/openarm_right_link4/openarm_right_link5/openarm_right_link6>
+            rel physics:body1 = </OpenArm/Geometry/world/openarm_right_link1/openarm_right_link2/openarm_right_link3/openarm_right_link4/openarm_right_link5/openarm_right_link6/openarm_right_ee_base_link>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -90.00021
+            float physics:upperLimit = 90.00021
+            custom float urdf:limit:effort = 7
+            custom float urdf:limit:velocity = 20.944
+        

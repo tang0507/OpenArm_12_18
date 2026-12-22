@@ -1,0 +1,467 @@
+{
+  "source": "998d0cb7c1b9870bc0e69c5fce608802e7122b6fcb876b7a0b3576875c3c2d21",
+  "arms": {
+    "right": [
+      {
+        "link": "openarm_right_link1",
+        "body": 1,
+        "part": "body",
+        "a": [
+          -0.0028331744411521104,
+          -0.06670332895649134,
+          0.003064395225768869
+        ],
+        "b": [
+          -0.0061303077299500325,
+          -0.03712430472797142,
+          -0.0029972525206417096
+        ],
+        "radius": 0.0644956463692461
+      },
+      {
+        "link": "openarm_right_link2",
+        "body": 2,
+        "part": "body",
+        "a": [
+          -0.006790000945329666,
+          0.0,
+          -0.025843749288469553
+        ],
+        "b": [
+          -0.006790000945329666,
+          0.0,
+          0.004093749914318323
+        ],
+        "radius": 0.055734488674321354
+      },
+      {
+        "link": "openarm_right_link3",
+        "body": 3,
+        "part": "body",
+        "a": [
+          -0.003839513286948204,
+          0.002199999988079071,
+          -0.15441962373442947
+        ],
+        "b": [
+          -0.003839513286948204,
+          0.002199999988079071,
+          -0.02457405119203032
+        ],
+        "radius": 0.04912404076460819
+      },
+      {
+        "link": "openarm_right_link4",
+        "body": 4,
+        "part": "body",
+        "a": [
+          -0.005000000819563866,
+          0.0,
+          -0.06750495592132211
+        ],
+        "b": [
+          -0.005000000819563866,
+          0.0,
+          -0.0035148668102920055
+        ],
+        "radius": 0.05221950084002766
+      },
+      {
+        "link": "openarm_right_link5",
+        "body": 5,
+        "part": "body",
+        "a": [
+          0.003850093111395836,
+          0.0,
+          -0.07880000276491045
+        ],
+        "b": [
+          0.003850093111395836,
+          0.0,
+          -0.010200000647455458
+        ],
+        "radius": 0.04064299452327378
+      },
+      {
+        "link": "openarm_right_link5",
+        "body": 5,
+        "part": "motor",
+        "a": [
+          0.0,
+          -0.017999999411404132,
+          -0.04550000000745058
+        ],
+        "b": [
+          0.0,
+          0.008400000818073749,
+          -0.04550000000745058
+        ],
+        "radius": 0.030478700009816208
+      },
+      {
+        "link": "openarm_right_link5",
+        "body": 5,
+        "part": "rod",
+        "a": [
+          -0.010186458939951605,
+          0.020235859492258285,
+          -0.05238950917548529
+        ],
+        "b": [
+          -0.016947929816196947,
+          0.023619516457565874,
+          -0.10343959751354577
+        ],
+        "radius": 0.030751703978038798
+      },
+      {
+        "link": "openarm_right_link5",
+        "body": 5,
+        "part": "yoke50",
+        "a": [
+          0.0,
+          -0.02433632779866457,
+          -0.106800002977252
+        ],
+        "b": [
+          0.0,
+          -0.02433632779866457,
+          -0.0357000008225441
+        ],
+        "radius": 0.02951283829025362
+      },
+      {
+        "link": "openarm_right_link5",
+        "body": 5,
+        "part": "yoke51",
+        "a": [
+          0.0,
+          0.02433632779866457,
+          -0.12457500351592898
+        ],
+        "b": [
+          0.0,
+          0.02433632779866457,
+          -0.01792500028386712
+        ],
+        "radius": 0.01887997620475992
+      },
+      {
+        "link": "openarm_right_link6",
+        "body": 6,
+        "part": "body",
+        "a": [
+          -0.01889383867383003,
+          -1.6763806343078613e-08,
+          8.381903171539307e-09
+        ],
+        "b": [
+          0.007902645319700238,
+          -1.6763806343078613e-08,
+          8.381903171539307e-09
+        ],
+        "radius": 0.03864235359177033
+      },
+      {
+        "link": "openarm_right_ee_base_link",
+        "body": 7,
+        "part": "bracket",
+        "a": [
+          0.027500003576278687,
+          -1.4901161193847656e-08,
+          -0.03365589026361704
+        ],
+        "b": [
+          0.027500003576278687,
+          -1.4901161193847656e-08,
+          0.0026297057047486305
+        ],
+        "radius": 0.018847011715988456
+      },
+      {
+        "link": "openarm_right_ee_base_link",
+        "body": 7,
+        "part": "disk",
+        "a": [
+          -0.0032999966293573366,
+          9.853392839431763e-07,
+          -0.04250049963593483
+        ],
+        "b": [
+          0.009300003200769423,
+          9.853392839431763e-07,
+          -0.04250049963593483
+        ],
+        "radius": 0.02933261884036516
+      }
+    ],
+    "left": [
+      {
+        "link": "openarm_left_link1",
+        "body": 1,
+        "part": "body",
+        "a": [
+          -0.006130307729950047,
+          0.03712430472797139,
+          0.002997252520641644
+        ],
+        "b": [
+          -0.0028331744411520957,
+          0.06670332895649138,
+          -0.0030643952257688014
+        ],
+        "radius": 0.06449564636924605
+      },
+      {
+        "link": "openarm_left_link2",
+        "body": 2,
+        "part": "body",
+        "a": [
+          -0.006790000945329666,
+          0.0,
+          -0.025843749288469553
+        ],
+        "b": [
+          -0.006790000945329666,
+          0.0,
+          0.004093749914318323
+        ],
+        "radius": 0.055734488674321354
+      },
+      {
+        "link": "openarm_left_link3",
+        "body": 3,
+        "part": "body",
+        "a": [
+          -0.003839513286948204,
+          0.002199999988079071,
+          -0.15441962373442947
+        ],
+        "b": [
+          -0.003839513286948204,
+          0.002199999988079071,
+          -0.02457405119203032
+        ],
+        "radius": 0.04912404076460819
+      },
+      {
+        "link": "openarm_left_link4",
+        "body": 4,
+        "part": "body",
+        "a": [
+          -0.005000000819563866,
+          0.0,
+          -0.06750495592132211
+        ],
+        "b": [
+          -0.005000000819563866,
+          0.0,
+          -0.0035148668102920055
+        ],
+        "radius": 0.05221950084002766
+      },
+      {
+        "link": "openarm_left_link5",
+        "body": 5,
+        "part": "body",
+        "a": [
+          0.003850093111395836,
+          0.0,
+          -0.07880000276491045
+        ],
+        "b": [
+          0.003850093111395836,
+          0.0,
+          -0.010200000647455458
+        ],
+        "radius": 0.0406426526587025
+      },
+      {
+        "link": "openarm_left_link5",
+        "body": 5,
+        "part": "motor",
+        "a": [
+          0.0,
+          -0.008400000818073749,
+          -0.045500000938773155
+        ],
+        "b": [
+          0.0,
+          0.017999999411404132,
+          -0.045500000938773155
+        ],
+        "radius": 0.030478699184515387
+      },
+      {
+        "link": "openarm_left_link5",
+        "body": 5,
+        "part": "rod",
+        "a": [
+          -0.010403507089020204,
+          -0.020302355660154824,
+          -0.05238498023136166
+        ],
+        "b": [
+          -0.0167177158996022,
+          -0.02354774410491759,
+          -0.1033963458882247
+        ],
+        "radius": 0.03056433824647569
+      },
+      {
+        "link": "openarm_left_link5",
+        "body": 5,
+        "part": "yoke50",
+        "a": [
+          0.0,
+          0.02433632779866457,
+          -0.106800002977252
+        ],
+        "b": [
+          0.0,
+          0.02433632779866457,
+          -0.0357000008225441
+        ],
+        "radius": 0.02951283829025362
+      },
+      {
+        "link": "openarm_left_link5",
+        "body": 5,
+        "part": "yoke51",
+        "a": [
+          0.0,
+          -0.02433632779866457,
+          -0.12457500351592898
+        ],
+        "b": [
+          0.0,
+          -0.02433632779866457,
+          -0.01792500028386712
+        ],
+        "radius": 0.01887997620475992
+      },
+      {
+        "link": "openarm_left_link6",
+        "body": 6,
+        "part": "body",
+        "a": [
+          -0.018893840909004207,
+          0.0,
+          0.0
+        ],
+        "b": [
+          0.007902640104293819,
+          0.0,
+          0.0
+        ],
+        "radius": 0.03864234958560273
+      },
+      {
+        "link": "openarm_left_ee_base_link",
+        "body": 7,
+        "part": "bracket",
+        "a": [
+          0.027499999850988388,
+          0.0,
+          -0.033655893569812176
+        ],
+        "b": [
+          0.027499999850988388,
+          0.0,
+          0.00262970342300832
+        ],
+        "radius": 0.018847011715988456
+      },
+      {
+        "link": "openarm_left_ee_base_link",
+        "body": 7,
+        "part": "disk",
+        "a": [
+          -0.003300000354647635,
+          1.000240445137024e-06,
+          -0.04250049963593483
+        ],
+        "b": [
+          0.009299999475479125,
+          1.000240445137024e-06,
+          -0.04250049963593483
+        ],
+        "radius": 0.02933261884036516
+      }
+    ]
+  },
+  "collision_sha256": {
+    "openarm_right_link3_10.stl": "d5343325b6bea41ce166bd4793c9f8bbd2f03c40c34d1cf7a447a98efd7801c3",
+    "openarm_right_link3_11.stl": "1fccc1afcbadd496e1244039394359fb42f2ce9bec0de1c97afe71a78d3530aa",
+    "openarm_right_link3_rest.stl": "4d4306ed64bfbb778d8f47b4de79388dc4e9458f8539add10904981a0678cf03",
+    "openarm_right_link3_26.stl": "85e3fd2bcbd41af826fcc6c9bb412251e21b02f584b57ba5e8507a6bc872511f",
+    "openarm_right_link3_29.stl": "e9ac519d34f79c8a57fa0fef5f052e0ec88de3ded35c75427733d80edca311bb",
+    "openarm_right_link4_rest.stl": "361dccccb9c44f82b142a1fde434886f20bf2fbfee40abe8538cb92173122326",
+    "openarm_right_link4_16.stl": "b1f454cac18446b663a55ee80c6f17182e9219678ea193b8376f47622bd19885",
+    "openarm_right_link4_17.stl": "dff5f96c58e686770f4d4dc1c5dffbc1a06c28fcd12d1cb5bfe786dc7eaee8fb",
+    "openarm_right_link4_21.stl": "e62a4c8bdba964eceb674c3f0fd20371813d60436753e403e5b73eef548eb28d",
+    "openarm_right_link4_27.stl": "976f7ad792572bee560a032d7a700429729fbbc33842d06384ea4defdabd1cde",
+    "openarm_right_link5_23.stl": "272da3e388a72609c8b6f3715bfcde290a0f8516aa180d1cec1f22ef202ed5c1",
+    "openarm_right_link5_28.stl": "5b03a142d9059dfe37242e28d273c824a1a7620c78e20c98efb4e803e7d9c3c7",
+    "openarm_right_link5_21.stl": "59ea7100196e3cb1316f30dd59e52a7e0685a17d8b3cb614ba49557fcfb00cb4",
+    "openarm_right_link5_50.stl": "38a9f1843ebf23a334b1d2e73edc7cd68cb05912ea12b7d01e884fffc4ffa724",
+    "openarm_right_link5_51.stl": "e3521452d9cdd24a49352fee75efe0b0e388633c0ba53ca3f8d38573173b670a",
+    "openarm_right_link5_52.stl": "1ce6a976f421d792c24c48d6c33d281ced6eff7fdee9fc4c04729e0b759692b2",
+    "openarm_right_link5_53.stl": "b7216dc7f06998fa6aab719126f61373b7bba8849f44966b965ad2a884d32a85",
+    "openarm_right_link5_54.stl": "e2dcd1353282b69616e23255c2becc17dadbc1816f8dce2d0a08c1c7b84980fa",
+    "openarm_right_link5_25.stl": "484b8b025d92adffbfb82cd6e67039fdb0ab859533c18f56a15a8fb23306d350",
+    "openarm_right_link5_62.stl": "00e0010a2a5e9e43aeb07dda1444f99fc0f0d272052b051225b8dcbb2a497c60",
+    "openarm_right_link5_65.stl": "4424ea11631fea3805717af9b4884eb7cdf62a884a5180809eed80bdfdb07fe3",
+    "openarm_right_link5_61.stl": "99b5a290f901a5dfbf65d94245fee1678d12ad0f87cf80c0048547bf8d36875f",
+    "openarm_right_link5_66.stl": "b338253d0f7851d3c4111c34b994c34529f3377f4e131315c33ab17300ac9c45",
+    "openarm_right_link5_60.stl": "d358115e443d814c3e46cfd5a29d22da2975f764ec74b0aba49b00fbc4c93808",
+    "openarm_right_link1_rest.stl": "ee4948bfc9cbab3c0f48a6c9a40e18bce951d522019b5ba9bf8addfc95eaad61",
+    "openarm_right_link1_45.stl": "051712b5c1244eb87eebbc5d16f817e9da0afee17b06fbb65e306ce4c8372aa9",
+    "openarm_right_link1_46.stl": "63c08c3e018b339ef497c9213f1fa3042b4968f3a26b3cb86fe8879d912c7133",
+    "openarm_right_link1_47.stl": "12315cd34af877a0fec04dfb16c659e0802115bff4196226ae8f71bc21eadb2b",
+    "openarm_right_link2_rest.stl": "8b5d222310d00a2c00b9a3e8dd9a00ebbe51f702f791075344c95d8786a363c5",
+    "openarm_right_link2_44.stl": "de3d3a12ee5806dcd1d703ccebc03c35ecfbc59300accd73e1c4a35c91003603",
+    "openarm_right_link6_21.stl": "007a883a0170262169fd53536115e18260b98cdee937cbbdff022738359bdd43",
+    "openarm_right_link6_56.stl": "9d5e6f96607755ccc75a77cdd956ad555c654bb80e172c4c479ac7afac9da683",
+    "openarm_right_link6_rest.stl": "9179a5e4735e928b8dc6dd775d2af9ef4b48798e06bcf94ec297a78fa768e19c",
+    "openarm_right_link6_59.stl": "3c443db70ab1d234664db4315fe5a45b23b8574f7c886ec91bfbd3da07ece287",
+    "openarm_right_ee_base_link_67.stl": "0d6725d7387fd6d080daaa252de6ffe83d091a846a92abcc979791eb3d04c799",
+    "openarm_right_ee_base_link_68.stl": "ae9ca76097f2d2968f0085003d7df9f2298ebfb33eec2238775954b6cfaf0b78",
+    "openarm_left_link3_10.stl": "4b5d4edae6dba751e583df25467089010b6a55f2250d07f298500ef949db9caa",
+    "openarm_left_link3_11.stl": "29d9826b07918f21a1ca372f5f1a82f64136c2f6999c66e456b0481f4a176f55",
+    "openarm_left_link3_rest.stl": "818258c763f7570f76a0fc465a14e9ef6a6b1eecc0bedafd2cc4e45a6ce407b7",
+    "openarm_left_link3_26.stl": "cf026fc77c09ec281eb1871288884c7c6786b4ff5ed626abe12ac7d66f003be2",
+    "openarm_left_link3_29.stl": "e9a3fdc513272ac8737f98ce32ea61a021cba432a4785388008253fc6b274cd5",
+    "openarm_left_link4_rest.stl": "a07529a6d7773fe105823ce8b112868bfdb2de3b8de083e34a8bb48c4f4d555d",
+    "openarm_left_link4_16.stl": "0d6a1b540924b07d2cb79aad2b159a8a044d78d7a0c1275c74286e2b386b86cc",
+    "openarm_left_link4_17.stl": "390be588f61f98552bf1a627b36e8908d95e138ffd3bcdfaae442f3bdd118d82",
+    "openarm_left_link4_21.stl": "8c7c34d5da918124e93c23a5fb00761604f4e6767e16de88e918d470b857affe",
+    "openarm_left_link4_27.stl": "5e7311c2bb7ae6d49dde38d21af978f0c3fea19140ec800faaea50068e42b14e",
+    "openarm_left_link5_23.stl": "5fcf403de9f29891875d2d7508a7ee44ad00e67e6a155692cac382cb53ee0696",
+    "openarm_left_link5_28.stl": "3473b6b2173f5bb00685bfaed1414ec9bfa8a38ab8697d1e3c53cfe3fb4273a8",
+    "openarm_left_link5_21.stl": "405d9cb947ad50d8af1b06bc11b0e19b78ad4d0330e256e3a7621f3fb52aa8c3",
+    "openarm_left_link5_50.stl": "92daabc8d967611949c7f0db07addfb061928a8af7c2f01eca4fe3cc4fd232d7",
+    "openarm_left_link5_51.stl": "7653ee39ff0387a3bf42a5af736d54a6593ebc312548e3f998673b7317db6337",
+    "openarm_left_link5_73.stl": "3a4a3e5d921ac65a389f7d07bd100dd7eeed8c89cbce66581e4d0287637a17a1",
+    "openarm_left_link5_53.stl": "5c5d284263ccb3bd852a89d90bd6cf26a5962aa96af263461addddf89eff9d04",
+    "openarm_left_link5_54.stl": "4e57d8b989349123dd3b5a1d450793e958e8ce805a6fd61333b9be4072b05247",
+    "openarm_left_link5_25.stl": "bbd0434803a30cfb973967588726dfbf9a1eadd77f0f7b0592b5c5a7b60570fe",
+    "openarm_left_link5_75.stl": "504857766e996fb2b9297c64068e7caa56723413cac6b7b4fb4ed4b98e9541a2",
+    "openarm_left_link5_65.stl": "e708c90d35f782c0958299a21222d8953741f639a8a270b1ea2150416297694e",
+    "openarm_left_link5_61.stl": "3c10920666c9e882e40a3fad23d3a7046237d1ab8763ac6ebfb2d5c72f4a0ce4",
+    "openarm_left_link5_66.stl": "23281c49730e914d4b80a005d0c36b7d4bf256db0c5b3d4f18aeb1f909bc8099",
+    "openarm_left_link5_60.stl": "c56b7dba315315fa17e0a488b733e55edda33f06838408ae108e7b9c5eb15a42",
+    "openarm_left_link1_rest.stl": "121c245b3293276c6e4e3d587c98d230ddd2327eafe293aaec522fb8f22568d3",
+    "openarm_left_link1_45.stl": "061b76181b9589f04ba71959cf91db8edb2d4e2ce5fa97159363b426d1c4854d",
+    "openarm_left_link1_46.stl": "f2fd81dad81f7fcf21dd45bc256767e1aa3f156f3e2372a39477cc84e2b50c93",
+    "openarm_left_link1_47.stl": "d82240fb16e86b4edbdef9ab3b86b69abb850a52c871774660d732e81be4ac7f",
+    "openarm_left_link2_rest.stl": "9a840687f94d65485368d157946530aa4d4e1c992a58533ab862bb35a7e1584e",
+    "openarm_left_link2_44.stl": "ab607d1933858049f416f0e0f0437b2d6cf85052a0a74402c6dd6f158e2cf7b4",
+    "openarm_left_link6_21.stl": "97ffad83194273c4b9c58467acdd48417878784162c734de1ad1c9ba0e7bbc3e",
+    "openarm_left_link6_56.stl": "352218dd22fa754d0590b7840effbf20ab1591de02c965bdffd3bd5c90819315",
+    "openarm_left_link6_rest.stl": "4306469b72e47d005f8d5bf0939fd9b7e7832ba4af26b09785f6764b96563eec",
+    "openarm_left_link6_59.stl": "0b375b8c37124e44820a2dc0689622128cf68f78fda6e19bb25c10243a3f434a",
+    "openarm_left_ee_base_link_67.stl": "a26f5edc7e9afcc6ecf55a0852450b9eaddbeb2223777d7b20e52440ce189f90",
+    "openarm_left_ee_base_link_68.stl": "3adfd0230adde5dba2f0dd8b707afe459a61d26d494fc16f73e86adbe4bf48f9"
+  }
+}

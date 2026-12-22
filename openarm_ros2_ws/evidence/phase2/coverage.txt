@@ -1,0 +1,14 @@
+right openarm_right_link1 max gap µm -1.0
+right openarm_right_link2 max gap µm -1.0
+right openarm_right_link3 max gap µm -1.0
+right openarm_right_link4 max gap µm -1.0
+right openarm_right_link5 max gap µm -1.0
+right openarm_right_link6 max gap µm -1.0
+right openarm_right_ee_base_link max gap µm -1.0
+left openarm_left_link1 max gap µm -1.0
+left openarm_left_link2 max gap µm -1.0
+left openarm_left_link3 max gap µm -1.0
+left openarm_left_link4 max gap µm -1.0
+left openarm_left_link5 max gap µm -1.0
+left openarm_left_link6 max gap µm -1.0
+left openarm_left_ee_base_link max gap µm -1.0

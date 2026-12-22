@@ -1,0 +1,6 @@
+Collision OK: 99 shapes, 14 hinges, FK, self, mid-path torso and overlapping goals
+Isaac offline OK: both start modes, lift, X/Y, work point, home and reach limit
+Pose IK OK: XYZ and RPY conversion, rotation, incompatible pose and home
+Mesh OK: 32 distinct files
+a725_palm_reference URDF vs solver FK | 949 samples | max 0.001593 mm, 0.000143 deg
+left_palm_reference URDF vs solver FK | 949 samples | max 0.001593 mm, 0.000143 deg

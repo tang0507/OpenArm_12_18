@@ -1,0 +1,52 @@
+{
+  "right": {
+    "cases": 24,
+    "max_error": 5.678106009499736e-07,
+    "q0": [
+      -0.2227946147509079,
+      0.00040504428627095173,
+      -0.000489908657907826,
+      0.4074742263658868,
+      0.00010103052996147004,
+      -0.004487246692085027,
+      0.0028574156428159423
+    ],
+    "singular_guard": true,
+    "velocity_scaling": 0.48113553423474004,
+    "damped_lambda": 0.004934222144034323
+  },
+  "left": {
+    "cases": 24,
+    "max_error": 5.678103571859199e-07,
+    "q0": [
+      0.2227946688622136,
+      -0.00040925378990031236,
+      0.0004893873941868733,
+      0.4074743265486978,
+      -0.00010103070377747307,
+      0.004487247833221997,
+      -0.0028573902486029074
+    ],
+    "singular_guard": true,
+    "velocity_scaling": 0.4811355385311253,
+    "damped_lambda": 0.00493422214690375
+  },
+  "fault_cases": {
+    "partial": 20,
+    "duplicate": 20,
+    "out_of_order": 20,
+    "future": 20,
+    "corrupt": 20,
+    "speed": 20,
+    "collision": 20,
+    "writer": 20,
+    "pause": 20,
+    "watchdog": 20,
+    "regress": 20,
+    "stale": 20,
+    "wall_watchdog": 20,
+    "hold": 20
+  },
+  "continuity_rechecked": true,
+  "excessive_drive_error_blocked": true
+}

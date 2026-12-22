@@ -16,6 +16,8 @@ from collision_guard import CollisionGuard, SIDES
 from geometry_msgs.msg import Point, Pose, PoseStamped, Quaternion
 from interactive_markers.interactive_marker_server import InteractiveMarkerServer
 from sensor_msgs.msg import JointState
+from std_msgs.msg import Bool
+from rclpy.qos import QoSProfile
 from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
 from visualization_msgs.msg import InteractiveMarker, InteractiveMarkerControl as Control
 from visualization_msgs.msg import InteractiveMarkerFeedback as Feedback, Marker
@@ -37,7 +39,7 @@ class Demo(Node):
         self.side = side
         self.guard = guard
         self.plans = plans
-        self.frame = ArmFrame(self.side)
+        self.frame = ArmFrame(self.side, guard.mount_shift[side] if guard else None)
         prefix = 'left/' if self.frame.left else ''
         self.fixed = self.declare_parameter('fixed_orientation', not self.isaac).value
         self.last_feedback = 0.
@@ -54,10 +56,17 @@ class Demo(Node):
             JointTrajectory, f'{self.side}_joint_trajectory_controller/joint_trajectory', 1)
         self.status = self.create_publisher(Marker, prefix + 'status', 1)
         self.create_subscription(JointState, 'joint_states', self.state, 1)
-        self.create_subscription(Point, prefix + 'target_mm', self.point, 1)
+        self.prefix = prefix
+        self.held = None if self.isaac else False
+        self.last_hold_state = 0.
+        self.sync_target = False
+        self.need_mouse_down = False
+        self.inputs = []
+        self.subscribe_goals()
         if self.isaac:
-            self.create_subscription(PoseStamped, prefix + 'target_pose', self.pose_goal, 1)
-        self.server = InteractiveMarkerServer(self, '/openarm_demo/' + prefix + 'palm')
+            self.create_subscription(Bool, 'hold_state', self.hold_changed, 10)
+        self.server = InteractiveMarkerServer(self, '/openarm_demo/' + prefix + 'palm',
+                                              feedback_sub_qos=QoSProfile(depth=10))
         marker = InteractiveMarker(name='palm', scale=0.24, pose=pose(self.target))
         marker.header.frame_id = 'world'
         for axis, direction in [('x', (0., 0., 0., 1.)), ('y', (0., 0., 1., 1.)),
@@ -70,6 +79,38 @@ class Demo(Node):
         self.create_timer(.1, self.display, clock=Clock(clock_type=ClockType.STEADY_TIME))
         self.get_logger().info(('Isaac' if self.isaac else 'Mock') +
                                f' DLS | drag XYZ or send /openarm_demo/{prefix}target_mm')
+
+    def subscribe_goals(self):
+        # Volatile subscriptions discard queued, unstamped XYZ/pose goals on release.
+        for sub in self.inputs:
+            self.destroy_subscription(sub)
+        self.inputs = [self.create_subscription(Point, self.prefix + 'target_mm', self.point, 1)]
+        if self.isaac:
+            self.inputs.append(self.create_subscription(
+                PoseStamped, self.prefix + 'target_pose', self.pose_goal, 1))
+
+    def hold_changed(self, msg):
+        self.last_hold_state = time.monotonic()
+        if self.held == msg.data:
+            return
+        was_held = self.held
+        self.held = msg.data
+        if self.held or was_held:
+            self.plans.pop(self.side, None)
+            self.warning = ''
+            self.target_rotation = None
+            self.need_mouse_down = True
+            self.sync_target = True
+            if not self.held:
+                self.subscribe_goals()
+
+    def blocked(self):
+        return self.isaac and (self.held is not False or self.sync_target or
+                               time.monotonic() - self.last_hold_state > .75)
+
+    def reset_marker(self):
+        self.server.setPose('palm', pose(self.target))
+        self.server.applyChanges()
 
     def state(self, msg):
         if self.isaac:
@@ -92,6 +133,10 @@ class Demo(Node):
             if np.isfinite(q).all():
                 self.q = q
                 self.last_feedback = time.monotonic()
+                if self.sync_target:
+                    self.target = self.frame.fk(q)[0]
+                    self.reset_marker()
+                    self.sync_target = False
                 if self.warning == 'Isaac feedback unavailable':
                     self.warning = ''
 
@@ -108,6 +153,16 @@ class Demo(Node):
             for e in subs))
 
     def drag(self, msg):
+        if self.blocked():
+            self.reset_marker()
+            return
+        if self.need_mouse_down:
+            # A mouse-up from a drag started before/during HOLD is not a new command.
+            if msg.event_type == Feedback.MOUSE_DOWN:
+                self.need_mouse_down = False
+            else:
+                self.reset_marker()
+            return
         if msg.event_type in (Feedback.POSE_UPDATE, Feedback.MOUSE_UP):
             p = msg.pose.position
             self.move(np.array([p.x, p.y, p.z]), msg.event_type == Feedback.MOUSE_UP)
@@ -116,6 +171,8 @@ class Demo(Node):
         self.move(np.array([msg.x, msg.y, msg.z])/1000., True)
 
     def pose_goal(self, msg):
+        if self.blocked():
+            return
         p, o = msg.pose.position, msg.pose.orientation
         quat = np.array([o.x, o.y, o.z, o.w])
         if msg.header.frame_id != 'world' or not np.isclose(np.linalg.norm(quat), 1., atol=1e-4):
@@ -127,6 +184,8 @@ class Demo(Node):
         self.move(np.array([p.x, p.y, p.z]), True, rotation)
 
     def move(self, target, report, rotation=None):
+        if self.blocked():
+            return
         explicit_pose = rotation is not None
         error = ''
         if self.isaac and not self.isaac_ready():
@@ -168,7 +227,11 @@ class Demo(Node):
             self.target_rotation = rotation
             point = JointTrajectoryPoint(positions=q.tolist(),
                 time_from_start=Duration(seconds=seconds).to_msg())
-            self.command.publish(JointTrajectory(joint_names=self.frame.names, points=[point]))
+            trajectory = JointTrajectory(joint_names=self.frame.names, points=[point])
+            if self.isaac:
+                trajectory.header.stamp.sec, trajectory.header.stamp.nanosec = divmod(
+                    self.last_stamp, 10**9)
+            self.command.publish(trajectory)
             if self.isaac:
                 self.plans[self.side] = (now + seconds, q)
             if report:
@@ -178,8 +241,7 @@ class Demo(Node):
         elif report or self.warning != error:
             self.get_logger().warning(error + ' | keeping previous target')
         self.warning = error
-        self.server.setPose('palm', pose(self.target))
-        self.server.applyChanges()
+        self.reset_marker()
 
     def display(self):
         label = Marker(type=Marker.TEXT_VIEW_FACING, ns='dls')
@@ -193,6 +255,9 @@ class Demo(Node):
         if self.isaac and not self.isaac_ready():
             label.text = 'Isaac feedback lost / paused' if self.last_feedback else 'Waiting for Isaac PhysX'
             label.color.r, label.color.g, label.color.b = 1., .55, .25
+        elif self.blocked():
+            label.text = 'HOLD - goals cancelled' if self.held else 'Waiting for hold state'
+            label.color.r, label.color.g, label.color.b = 1., .3, .25
         elif self.warning or self.q is None:
             label.text = self.warning or 'Waiting for joint states'
             label.color.r, label.color.g, label.color.b = 1., .55, .25

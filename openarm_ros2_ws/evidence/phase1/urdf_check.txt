@@ -1,0 +1,34 @@
+robot name is: openarm_v2_lab_kinematic_only
+---------- Successfully Parsed XML ---------------
+root Link: world has 1 child(ren)
+    child(1):  openarm_body_link0
+        child(1):  openarm_body_arm_origin
+        child(2):  openarm_body_camera_mount_point
+            child(1):  openarm_body_zed_support_base_link
+                child(1):  openarm_body_zed_support_camera_mount_point
+                    child(1):  openarm_body_zed_camera_link
+                        child(1):  openarm_body_zed_camera_center
+                            child(1):  openarm_body_zed_left_camera_frame
+                                child(1):  openarm_body_zed_left_camera_frame_optical
+                            child(2):  openarm_body_zed_right_camera_frame
+                                child(1):  openarm_body_zed_right_camera_frame_optical
+        child(3):  openarm_left_base_link
+            child(1):  openarm_left_link1
+                child(1):  openarm_left_link2
+                    child(1):  openarm_left_link3
+                        child(1):  openarm_left_link4
+                            child(1):  openarm_left_link5
+                                child(1):  openarm_left_link6
+                                    child(1):  openarm_left_ee_base_link
+                                        child(1):  left_palm_reference
+                                        child(2):  openarm_left_v2_mount
+        child(4):  openarm_right_base_link
+            child(1):  openarm_right_link1
+                child(1):  openarm_right_link2
+                    child(1):  openarm_right_link3
+                        child(1):  openarm_right_link4
+                            child(1):  openarm_right_link5
+                                child(1):  openarm_right_link6
+                                    child(1):  openarm_right_ee_base_link
+                                        child(1):  openarm_right_v2_mount
+                                        child(2):  a725_palm_reference

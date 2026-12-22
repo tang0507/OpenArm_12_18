@@ -1,0 +1,18 @@
+world -> left_palm_reference
+XYZ (mm)   0.200 151.351 288.438
+RPY (deg)  119.790 -0.093 -90.155
+world -> a725_palm_reference
+XYZ (mm)   0.200 -152.350 302.959
+RPY (deg)  -122.361 -0.106 90.185
+publisher: beginning loop
+publishing #1: geometry_msgs.msg.Point(x=0.2, y=151.35, z=213.4)
+
+publisher: beginning loop
+publishing #1: geometry_msgs.msg.Point(x=0.2, y=-152.348, z=214.4)
+
+world -> left_palm_reference
+XYZ (mm)   0.200 151.350 213.400
+RPY (deg)  90.000 -0.000 -90.000
+world -> a725_palm_reference
+XYZ (mm)   0.200 -152.350 302.959
+RPY (deg)  -122.361 -0.106 90.185

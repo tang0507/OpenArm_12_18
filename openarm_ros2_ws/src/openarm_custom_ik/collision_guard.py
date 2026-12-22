@@ -67,6 +67,7 @@ def native():
 class CollisionGuard:
     """Merge fixed links as in PhysX. A moving body's index is its joint index + 1."""
     def __init__(self, folder, arms):
+        self.mount_shift = {s: arms[s].get('mount_shift') for s in SIDES}
         self.lib = native()
         self.handle = self.lib.create_hulls()
         weakref.finalize(self, self.lib.free_hulls, self.handle)
@@ -106,7 +107,15 @@ class CollisionGuard:
             raise ValueError('Incomplete OpenArm collision model')
         # The fixed base and platform never move relative to one another.
         self.parents[-1] = 0
-        self._add(len(self.parents)-1, 'Platform', box(PLATFORM_SIZE) + PLATFORM_CENTER)
+        self.lab = 'optical_table' in links
+        if self.lab:
+            for name in ('mount_plate', 'optical_table'):
+                joint = robot.find(f"joint/child[@link='{name}']/..")
+                if (joint.get('type') != 'fixed' or joint.find('parent').get('link') != 'world'
+                        or name not in self.labels):
+                    raise ValueError(f'Invalid environment: {name}')
+        else:
+            self._add(len(self.parents)-1, 'Platform', box(PLATFORM_SIZE) + PLATFORM_CENTER)
 
     def _add(self, body, link, points):
         points = np.ascontiguousarray(points, dtype=np.float64)

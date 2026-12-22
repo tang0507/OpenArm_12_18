@@ -1,0 +1,818 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="openarm_lab" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link name="world" />
+  <link name="openarm_body_link0">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.01627169562 0.0 0.2433653277268" />
+      <mass value="3.734812201783" />
+      <inertia ixx="0.2475196717666" ixy="0.0" ixz="0.0" iyy="0.2516022327277" iyz="0.0" izz="0.01401835876591" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_body_link0.stl" />
+      </geometry>
+      <material name="lab_openarm_body_link0">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_body_link0_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_body_link0_foot.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_body_link0_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_body_link0_pillar.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_body_link0_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_body_link0_chest.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_body_link0_mount_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
+    <parent link="world" />
+    <child link="openarm_body_link0" />
+  </joint>
+  <link name="openarm_body_arm_origin" />
+  <joint name="openarm_body_arm_origin_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.697" />
+    <parent link="openarm_body_link0" />
+    <child link="openarm_body_arm_origin" />
+  </joint>
+  <link name="openarm_left_base_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00253123748061566 0.0258185540330169 2.70658291858903e-05" />
+      <mass value="1.1432284943239561" />
+      <inertia ixx="0.00113607806226198" ixy="-3.81487993180929e-07" ixz="1.09161247709715e-08" iyy="0.00159935208714031" iyz="-2.7521421737084e-08" izz="0.000750541980863571" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_base_link.stl" />
+      </geometry>
+      <material name="lab_openarm_left_base_link">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_left_base_link_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_base_link_31.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_base_link_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_base_link_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_base_link_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_base_link_47.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_base_link_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_base_link_48.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_left_base_link_mount_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.000155244834220596 0.031534102706987 0.688835357700534" />
+    <parent link="openarm_body_link0" />
+    <child link="openarm_left_base_link" />
+  </joint>
+  <link name="openarm_left_link1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000900350355624244 0.0444659716892874 2.88441021165683e-05" />
+      <mass value="1.1416684646202298" />
+      <inertia ixx="0.0010943212038551" ixy="-9.41628673674543e-06" ixz="4.53422182483102e-08" iyy="0.000759199728161993" iyz="-6.66755698859637e-08" izz="0.000670659201019629" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link1.stl" />
+      </geometry>
+      <material name="lab_openarm_left_link1">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_left_link1_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link1_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link1_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link1_45.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link1_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link1_46.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link1_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link1_47.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_left_joint1" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0.0625 0" />
+    <parent link="openarm_left_base_link" />
+    <child link="openarm_left_link1" />
+    <axis xyz="0 1 0" />
+    <limit effort="40" lower="-3.4907" upper="1.3963" velocity="16.755" />
+  </joint>
+  <link name="openarm_left_link2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0247184924346635 -7.60578399428002e-08 -0.0312643102292087" />
+      <mass value="0.2775092746011571" />
+      <inertia ixx="0.000153588833784759" ixy="2.94422592188677e-10" ixz="5.21056076779068e-06" iyy="0.000113062180225725" iyz="-3.75816911469744e-10" izz="8.22999351863579e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link2.stl" />
+      </geometry>
+      <material name="lab_openarm_left_link2">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_left_link2_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link2_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link2_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link2_44.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_left_joint2" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0.0600000000000001 0" />
+    <parent link="openarm_left_link1" />
+    <child link="openarm_left_link2" />
+    <axis xyz="-1 0 0" />
+    <limit effort="40" lower="-3.3161" upper="0.17453" velocity="16.755" />
+  </joint>
+  <link name="openarm_left_link3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00300861804638783 -0.000514813312550808 -0.109368241429434" />
+      <mass value="1.073863338202347" />
+      <inertia ixx="0.00128939636591746" ixy="-2.29951046666492e-07" ixz="-6.76161926984358e-05" iyy="0.00114018992179734" iyz="-1.06260802872572e-05" izz="0.000559765478676303" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link3.stl" />
+      </geometry>
+      <material name="lab_openarm_left_link3">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_left_link3_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link3_10.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link3_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link3_11.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link3_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link3_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link3_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link3_26.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link3_4">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link3_29.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_left_joint3" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 -0.0662500000000008" />
+    <parent link="openarm_left_link2" />
+    <child link="openarm_left_link3" />
+    <axis xyz="0 0 -1" />
+    <limit effort="27" lower="-1.5708" upper="1.5708" velocity="5.4454" />
+  </joint>
+  <link name="openarm_left_link4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.003064157562730041 -0.0014121881763797634 -0.05909153710764349" />
+      <mass value="0.6137996920684281" />
+      <inertia ixx="0.00037049291483121343" ixy="5.592789046268927e-06" ixz="-2.4241134650165047e-07" iyy="0.0003659064085706905" iyz="4.822776045604358e-06" izz="0.00020162843815600586" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link4.stl" />
+      </geometry>
+      <material name="lab_openarm_left_link4">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_left_link4_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link4_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link4_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link4_16.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link4_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link4_17.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link4_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link4_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link4_4">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link4_27.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_left_joint4" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 -0.15375" />
+    <parent link="openarm_left_link3" />
+    <child link="openarm_left_link4" />
+    <axis xyz="0 -1 0" />
+    <limit effort="27" lower="0" upper="2.4435" velocity="5.4454" />
+  </joint>
+  <link name="openarm_left_link5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.000737188580130584 0.000412406544351845 -0.047093829077211" />
+      <mass value="0.6156588026168502" />
+      <inertia ixx="0.000279653368752989" ixy="-3.31745289972445e-06" ixz="7.68097311403736e-07" iyy="0.000334599623120095" iyz="1.49934409279756e-07" izz="0.000176662464388138" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5.stl" />
+      </geometry>
+      <material name="lab_openarm_left_link5">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_left_link5_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_23.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_28.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_50.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_4">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_51.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_5">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_73.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_6">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_53.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_7">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_54.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_8">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_25.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_9">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_75.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_10">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_65.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_11">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_61.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_12">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_66.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link5_13">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link5_60.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_left_joint5" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 -0.0955000000000005" />
+    <parent link="openarm_left_link4" />
+    <child link="openarm_left_link5" />
+    <axis xyz="0 0 -1" />
+    <limit effort="7" lower="-1.5708" upper="1.5708" velocity="20.944" />
+  </joint>
+  <link name="openarm_left_link6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="2.27438423593244e-05 -0.00068649602098908 5.44000494765995e-05" />
+      <mass value="0.475202773187987" />
+      <inertia ixx="0.000179275941446964" ixy="-6.58439346712228e-08" ixz="-3.37101167120887e-08" iyy="0.000136247512758587" iyz="-3.32253600295544e-08" izz="0.000135340695937386" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link6.stl" />
+      </geometry>
+      <material name="lab_openarm_left_link6">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_left_link6_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link6_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link6_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link6_56.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link6_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link6_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_link6_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_link6_59.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_left_joint6" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 -0.120499999999998" />
+    <parent link="openarm_left_link5" />
+    <child link="openarm_left_link6" />
+    <axis xyz="0 -1 0" />
+    <limit effort="7" lower="-0.7854" upper="0.7854" velocity="20.944" />
+  </joint>
+  <joint name="openarm_left_joint7" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="openarm_left_link6" />
+    <child link="openarm_left_ee_base_link" />
+    <axis xyz="1 0 0" />
+    <limit effort="7" lower="-1.5708" upper="1.5708" velocity="20.944" />
+  </joint>
+  <link name="openarm_left_ee_base_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_ee_base_link.stl" />
+      </geometry>
+      <material name="lab_openarm_left_ee_base_link">
+        <color rgba="0.56 0.60 0.66 1" />
+      </material>
+    </visual>
+    <collision name="openarm_left_ee_base_link_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_ee_base_link_67.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_left_ee_base_link_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_left_ee_base_link_68.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0118706571478437 5.92643547390509e-07 -0.0295058811125851" rpy="0 0 0" />
+      <mass value="0.2643290357463559" />
+      <inertia ixx="0.00016481295378877297" ixy="1.7469746522251457e-09" ixz="-6.4174355098227e-05" iyy="0.00020946130649452033" iyz="2.4282019683655356e-09" izz="0.00013080944523679623" />
+    </inertial>
+  </link>
+  <link name="openarm_right_base_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00253123748061566 -0.0258185540330169 2.70658291858903e-05" />
+      <mass value="1.1432284943239561" />
+      <inertia ixx="0.00113607806226198" ixy="3.81487993180929e-07" ixz="1.09161247709715e-08" iyy="0.00159935208714031" iyz="2.7521421737084e-08" izz="0.000750541980863571" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_base_link.stl" />
+      </geometry>
+      <material name="lab_openarm_right_base_link">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_right_base_link_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_base_link_31.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_base_link_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_base_link_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_base_link_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_base_link_47.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_base_link_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_base_link_48.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_right_base_link_mount_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="4.9737991503207e-16 -0.03 0.689" />
+    <parent link="openarm_body_link0" />
+    <child link="openarm_right_base_link" />
+  </joint>
+  <link name="openarm_right_link1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000900350355624244 -0.0444659716892874 2.88441021165683e-05" />
+      <mass value="1.1416684646202298" />
+      <inertia ixx="0.0010943212038551" ixy="9.41628673674543e-06" ixz="4.53422182483102e-08" iyy="0.000759199728161993" iyz="6.66755698859637e-08" izz="0.000670659201019629" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link1.stl" />
+      </geometry>
+      <material name="lab_openarm_right_link1">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_right_link1_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link1_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link1_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link1_45.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link1_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link1_46.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link1_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link1_47.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_right_joint1" type="revolute">
+    <origin rpy="0 0 0" xyz="0 -0.0625 0" />
+    <parent link="openarm_right_base_link" />
+    <child link="openarm_right_link1" />
+    <axis xyz="0 -1 0" />
+    <limit effort="40" lower="-1.3963" upper="3.4907" velocity="16.755" />
+  </joint>
+  <link name="openarm_right_link2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0247184924346635 7.60578399428002e-08 -0.0312643102292087" />
+      <mass value="0.2775092746011571" />
+      <inertia ixx="0.000153588833784759" ixy="-2.94422592188677e-10" ixz="5.21056076779068e-06" iyy="0.000113062180225725" iyz="3.75816911469744e-10" izz="8.22999351863579e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link2.stl" />
+      </geometry>
+      <material name="lab_openarm_right_link2">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_right_link2_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link2_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link2_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link2_44.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_right_joint2" type="revolute">
+    <origin rpy="0 0 0" xyz="0 -0.0600000000000001 0" />
+    <parent link="openarm_right_link1" />
+    <child link="openarm_right_link2" />
+    <axis xyz="-1 0 0" />
+    <limit effort="40" lower="-0.17453" upper="3.3161" velocity="16.755" />
+  </joint>
+  <link name="openarm_right_link3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00300861804638783 -0.000514813312550808 -0.109368241429434" />
+      <mass value="1.073863338202347" />
+      <inertia ixx="0.00128939636591746" ixy="-2.29951046666492e-07" ixz="-6.76161926984358e-05" iyy="0.00114018992179734" iyz="-1.06260802872572e-05" izz="0.000559765478676303" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link3.stl" />
+      </geometry>
+      <material name="lab_openarm_right_link3">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_right_link3_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link3_10.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link3_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link3_11.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link3_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link3_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link3_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link3_26.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link3_4">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link3_29.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_right_joint3" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 -0.0662500000000008" />
+    <parent link="openarm_right_link2" />
+    <child link="openarm_right_link3" />
+    <axis xyz="0 0 -1" />
+    <limit effort="27" lower="-1.5708" upper="1.5708" velocity="5.4454" />
+  </joint>
+  <link name="openarm_right_link4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.003064157562730041 -0.0014122590803090417 -0.05909153710764349" />
+      <mass value="0.6137996920684281" />
+      <inertia ixx="0.00037049279190898114" ixy="5.611955193992942e-06" ixz="-2.4241134650165047e-07" iyy="0.0003659064085706905" iyz="4.840646693537544e-06" izz="0.0002016283152337734" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link4.stl" />
+      </geometry>
+      <material name="lab_openarm_right_link4">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_right_link4_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link4_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link4_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link4_16.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link4_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link4_17.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link4_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link4_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link4_4">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link4_27.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_right_joint4" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 -0.15375" />
+    <parent link="openarm_right_link3" />
+    <child link="openarm_right_link4" />
+    <axis xyz="0 -1 0" />
+    <limit effort="27" lower="0" upper="2.4435" velocity="5.4454" />
+  </joint>
+  <link name="openarm_right_link5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.000737188580130584 -0.000412406544351845 -0.047093829077211" />
+      <mass value="0.6156588026168502" />
+      <inertia ixx="0.000279653368752989" ixy="3.31745289972445e-06" ixz="7.68097311403736e-07" iyy="0.000334599623120095" iyz="-1.49934409279756e-07" izz="0.000176662464388138" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5.stl" />
+      </geometry>
+      <material name="lab_openarm_right_link5">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_right_link5_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_23.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_28.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_50.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_4">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_51.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_5">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_52.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_6">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_53.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_7">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_54.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_8">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_25.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_9">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_62.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_10">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_65.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_11">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_61.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_12">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_66.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link5_13">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link5_60.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_right_joint5" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 -0.0955000000000005" />
+    <parent link="openarm_right_link4" />
+    <child link="openarm_right_link5" />
+    <axis xyz="0 0 -1" />
+    <limit effort="7" lower="-1.5708" upper="1.5708" velocity="20.944" />
+  </joint>
+  <link name="openarm_right_link6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="2.27438423593244e-05 0.00068649602098908 5.44000494765995e-05" />
+      <mass value="0.475202773187987" />
+      <inertia ixx="0.000179275941446964" ixy="6.58439346712228e-08" ixz="-3.37101167120887e-08" iyy="0.000136247512758587" iyz="3.32253600295544e-08" izz="0.000135340695937386" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link6.stl" />
+      </geometry>
+      <material name="lab_openarm_right_link6">
+        <color rgba="0.19 0.215 0.25 1" />
+      </material>
+    </visual>
+    <collision name="openarm_right_link6_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link6_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link6_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link6_56.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link6_2">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link6_rest.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_link6_3">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_link6_59.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="openarm_right_joint6" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 -0.120499999999998" />
+    <parent link="openarm_right_link5" />
+    <child link="openarm_right_link6" />
+    <axis xyz="0 1 0" />
+    <limit effort="7" lower="-0.7854" upper="0.7854" velocity="20.944" />
+  </joint>
+  <joint name="openarm_right_joint7" type="revolute">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="openarm_right_link6" />
+    <child link="openarm_right_ee_base_link" />
+    <axis xyz="1 0 0" />
+    <limit effort="7" lower="-1.5708" upper="1.5708" velocity="20.944" />
+  </joint>
+  <link name="openarm_right_ee_base_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_ee_base_link.stl" />
+      </geometry>
+      <material name="lab_openarm_right_ee_base_link">
+        <color rgba="0.56 0.60 0.66 1" />
+      </material>
+    </visual>
+    <collision name="openarm_right_ee_base_link_0">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_ee_base_link_67.stl" />
+      </geometry>
+    </collision>
+    <collision name="openarm_right_ee_base_link_1">
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/openarm_right_ee_base_link_68.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0118706613558344 5.77476191485072e-07 -0.0295058801413103" rpy="0 0 0" />
+      <mass value="0.2643290357463559" />
+      <inertia ixx="0.00016481295378877124" ixy="1.7469746576129932e-09" ixz="-6.417435509822646e-05" iyy="0.00020946130649451868" iyz="2.428201974405003e-09" izz="0.0001308094452367963" />
+    </inertial>
+  </link>
+  <link name="a725_palm_reference" />
+  <joint name="palm_reference_joint" type="fixed">
+    <parent link="openarm_right_ee_base_link" />
+    <child link="a725_palm_reference" />
+    <origin xyz="0.0002 0.00115 -0.0476" rpy="-1.5707963267948966 0 1.5707963267948966" />
+  </joint>
+  <link name="left_palm_reference" />
+  <joint name="left_palm_reference_joint" type="fixed">
+    <parent link="openarm_left_ee_base_link" />
+    <child link="left_palm_reference" />
+    <origin xyz="0.0002 -0.00115 -0.0476" rpy="1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+  <link name="openarm_right_flange" />
+  <joint name="openarm_right_flange_joint" type="fixed">
+    <parent link="openarm_right_ee_base_link" />
+    <child link="openarm_right_flange" />
+    <origin xyz="4.21249620785602e-09 9.84833711662247e-07 -0.0495004990314294" rpy="3.14159265358973 -7.34967642301854e-14 1.57079632679486" />
+  </joint>
+  <link name="openarm_left_flange" />
+  <joint name="openarm_left_flange_joint" type="fixed">
+    <parent link="openarm_left_ee_base_link" />
+    <child link="openarm_left_flange" />
+    <origin xyz="4.50556569830951e-12 1.00000106576914e-06 -0.0495005000027043" rpy="3.14159265358973 1.62092561595273e-14 1.57079632679493" />
+  </joint>
+  <xacro:include filename="environment.xacro" />
+</robot>

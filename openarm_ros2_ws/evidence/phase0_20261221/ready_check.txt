@@ -1,0 +1,13 @@
+SQLite integrity: ok
+right same command stamps @ 249450013009 ns. max goal diff rad 0.0
+right same command stamps @ 249550013015 ns. max goal diff rad 0.0
+left same command stamps @ 246900012876 ns. max goal diff rad 0.0
+right offline dz mm 0.0 J4 deg 0.0 rank 5 sigma_min 3.2638271188745335e-19 cond 1.9302077810536474e+18 closest position limit rad 0.0
+left offline dz mm 0.0 J4 deg 0.0 rank 5 sigma_min 3.2638271188745335e-19 cond 1.9302077810536474e+18 closest position limit rad 0.0
+bilateral planned path from DOWN: clear
+right offline dz mm 10.0 J4 deg 23.346553431123645 rank 6 sigma_min 0.035721822965985625 cond 17.391764765825112 closest position limit rad 0.17490504428627093
+left offline dz mm 10.0 J4 deg 23.346559171175898 rank 6 sigma_min 0.03572183147333242 cond 17.391760619055795 closest position limit rad 0.1749092537899003
+bilateral planned path from DOWN: clear
+right offline dz mm 30.0 J4 deg 40.61945097305202 rank 6 sigma_min 0.06026151777168213 cond 10.02534202546447 closest position limit rad 0.17524157131551374
+left offline dz mm 30.0 J4 deg 40.61945447250004 rank 6 sigma_min 0.060261522446960765 cond 10.025341234772538 closest position limit rad 0.1752458913382311
+bilateral planned path from DOWN: clear

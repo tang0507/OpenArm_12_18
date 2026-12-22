@@ -15,7 +15,7 @@ cd ~/OpenArm
 
 ## Isaac Sim 與 RViz2 即時控制
 
-在已安裝 ROS 2 Humble、ros2_control、ros2_controllers、RViz2、Interactive Markers、Xacro、PyKDL、NumPy、Bullet（Ubuntu 套件 `libbullet-dev`）與 colcon 的 Ubuntu 22.04 上，首次下載後先編譯。
+在已安裝 ROS 2 Humble、ros2_control、ros2_controllers、RViz2、Interactive Markers、Xacro、PyKDL、NumPy、PyQt5（`python3-pyqt5`）、Bullet（Ubuntu 套件 `libbullet-dev`）與 colcon 的 Ubuntu 22.04 上，首次下載後先編譯。
 
 ```bash
 cd ~/OpenArm
@@ -31,6 +31,8 @@ cd ~/OpenArm
 ./rviz_ik.sh target 357 -380 522.8
 ./rviz_ik.sh tcp
 ```
+
+**模擬中途停止**　點浮動面板的「停止雙臂」，或在面板有焦點時按空白鍵。確認「已停止」後，兩臂保持位置。點「解除停止」只會開放新指令，原軌跡已取消。詳見[雙臂停止與解除](實機操作筆記.md#雙臂停止與解除)。此功能僅用於 Isaac Sim。
 
 左手請用 `./rviz_ik.sh left target 0.2 151.35 243.4` 抬高 30 mm，停穩後用 `./rviz_ik.sh left pose` 讀取位置和姿態。右手可加 `right` 或省略。兩臂分開下令，送出前會一起檢查兩臂路徑。若 RViz 顯示 `Collision`，請改選中間位置再試。詳見[左手教學](左手教學.md)。
 

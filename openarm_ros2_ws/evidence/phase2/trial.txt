@@ -1,0 +1,8 @@
+0 left 0.13185662150197192
+12 right 0.13187092986675358
+24 both 0.13185699334769468
+98 approach 0.13185638708052827
+rviz PyQt5.QtCore.QSize(1250, 825) evidence/phase2/approach.png
+118 separate 0.05020013944247699
+rviz PyQt5.QtCore.QSize(1250, 825) evidence/phase2/separate.png
+1958 /home/tang-ron-hui/OpenArm/openarm_ros2_ws/evidence/phase2/live.jsonl.gz

@@ -11,6 +11,8 @@ from isaacsim import SimulationApp
 stop_requested = False
 folder = Path(sys.argv[1]).resolve()
 headless = '--headless' in sys.argv
+dls = '--dls' in sys.argv
+benchmark = '--benchmark' in sys.argv
 sys.argv = sys.argv[:1]
 app = SimulationApp(dict(
     headless=headless, enable_crashreporter=False, multi_gpu=False,
@@ -100,19 +102,21 @@ def scene(cfg, guard):
     sun = UsdLux.DistantLight.Define(stage, '/Key')
     sun.CreateIntensityAttr(1700.)
     sun.AddRotateXYZOp().Set(Gf.Vec3f(25., -40., -35.))
-    floor = UsdGeom.Cube.Define(stage, '/Platform')
-    floor.CreateSizeAttr(1.)
-    floor.AddTranslateOp().Set(Gf.Vec3d(*PLATFORM_CENTER))
-    floor.AddScaleOp().Set(Gf.Vec3f(*PLATFORM_SIZE))
-    platform = P.CollisionAPI.Apply(floor.GetPrim())
-    platform.CreateCollisionEnabledAttr(True)
+    if not guard.lab:
+        floor = UsdGeom.Cube.Define(stage, '/Platform')
+        floor.CreateSizeAttr(1.)
+        floor.AddTranslateOp().Set(Gf.Vec3d(*PLATFORM_CENTER))
+        floor.AddScaleOp().Set(Gf.Vec3f(*PLATFORM_SIZE))
+        platform = P.CollisionAPI.Apply(floor.GetPrim())
+        platform.CreateCollisionEnabledAttr(True)
+        floor.CreateDisplayColorAttr([Gf.Vec3f(.23, .29, .36)])
     if (any(remaining.values()) or adjacent != guard.adjacent or
-            not art.GetEnabledSelfCollisionsAttr().Get() or not platform.GetCollisionEnabledAttr().Get()):
+            not art.GetEnabledSelfCollisionsAttr().Get() or (not guard.lab and not platform.GetCollisionEnabledAttr().Get())):
         raise RuntimeError('Incomplete PhysX collision model or incorrect hinge exclusions')
     count = sum(map(len, guard.shapes.values()))
     print(f'Collision audit: self=True floor=True adjacent={len(adjacent)} '
           f'matched shapes={count}', flush=True)
-    floor.CreateDisplayColorAttr([Gf.Vec3f(.23, .29, .36)])
+    print('Fixed environment:', 'lab table + plate' if guard.lab else 'platform', flush=True)
     if not headless:
         from omni.kit.viewport.utility import get_active_viewport
         camera = UsdGeom.Camera.Define(stage, '/OpenArmView')
@@ -138,7 +142,10 @@ def run():
     import omni.physics.tensors as tensors
     import rclpy
     from rclpy.signals import SignalHandlerOptions
-    from isaac_ros_adapter import Adapter
+    if dls:
+        from dls_guard import DlsAdapter as Adapter
+    else:
+        from isaac_ros_adapter import Adapter
 
     cfg = json.loads((folder / 'arms.json').read_text())
     from collision_guard import CollisionGuard
@@ -149,6 +156,10 @@ def run():
     if error:
         raise RuntimeError(error)
     scene(cfg, guard)
+    if benchmark:
+        # Tensor feedback comes from PhysX directly. No headless USD repaint.
+        import carb
+        carb.settings.get_settings().set_bool('/physics/updateToUsd', False)
     timeline = omni.timeline.get_timeline_interface()
     timeline.play()
     for _ in range(8):
@@ -162,12 +173,41 @@ def run():
     physics = omni.physics.core.get_physics_simulation_interface()
     sub = physics.subscribe_physics_on_step_events(pre_step=False, order=0, on_update=node.step)
     try:
+        if benchmark:
+            if not (headless and dls):
+                raise ValueError('Invalid benchmark configuration')
+            import time
+            import omni.physx
+            simulation = omni.physx.get_physx_simulation_interface()
+            while not stop_requested and rclpy.ok() and timeline.is_playing():
+                start = time.monotonic()
+                node.guard()
+                previous = node.tick
+                simulation.simulate(1./240., node.now)
+                simulation.fetch_results()
+                if node.failure:
+                    raise node.failure
+                if node.tick != previous + 1:
+                    raise RuntimeError('Expected exactly one physics step')
+                rclpy.spin_once(node, timeout_sec=0.)
+                # Pace accelerated physics to leave time for the ROS round trip.
+                # Keep the lab timing comparison at or below real time so one
+                # host scheduling delay cannot consume several physics ticks.
+                pace = 1./240. if guard.lab else .0015
+                time.sleep(max(0., pace - (time.monotonic()-start)))
+                if guard.lab:
+                    # Process any trajectory that arrived while the headless
+                    # loop was sleeping, before advancing the next physics tick.
+                    rclpy.spin_once(node, timeout_sec=0.)
+            return
         while not stop_requested and app.is_running() and rclpy.ok() and not timeline.is_stopped():
             app.update()
             if node.failure:
                 raise node.failure
             if not timeline.is_playing():
                 node.pause()
+            if dls:
+                node.watch()
             rclpy.spin_once(node, timeout_sec=0.0)
             node.guard()
     finally:

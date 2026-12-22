@@ -1,0 +1,7 @@
+[('phase0_shutdown_probe', '/openarm_demo')]
+joint_states 0 0
+/clock 0 0
+/tf 0 0
+/tf_static 0 0
+right_joint_trajectory_controller/joint_trajectory 0 0
+left_joint_trajectory_controller/joint_trajectory 0 0

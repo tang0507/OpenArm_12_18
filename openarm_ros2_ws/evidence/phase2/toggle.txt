@@ -1,0 +1,3 @@
+display off: DELETEALL received; 25 valid measurements without debug markers
+display on: markers restored
+isaac PyQt5.QtCore.QSize(1200, 900) evidence/phase2/isaac_end.png

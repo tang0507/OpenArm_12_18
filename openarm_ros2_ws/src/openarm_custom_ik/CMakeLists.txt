@@ -11,7 +11,7 @@ install(TARGETS openarm_hulls LIBRARY DESTINATION lib/${PROJECT_NAME})
 set(ref "${CMAKE_CURRENT_SOURCE_DIR}/../../../OpenArm_Handoff/sim_reference")
 install(FILES "${ref}/check_kinematics.py" "${ref}/sim_chain_only.urdf"
               "${ref}/A725_Forceps_IK.csv" model.py isaac_env.sh isaac_live.py
-              isaac_ros_adapter.py collision_guard.py DESTINATION lib/${PROJECT_NAME})
-install(PROGRAMS ik_node.py verify.py pose_cli.py DESTINATION lib/${PROJECT_NAME})
-install(DIRECTORY launch config DESTINATION share/${PROJECT_NAME})
+              isaac_ros_adapter.py collision_guard.py dls_math.py dls_guard.py minimum_distance.py DESTINATION lib/${PROJECT_NAME})
+install(PROGRAMS ik_node.py verify.py pose_cli.py hold_panel.py dls_node.py distance_node.py DESTINATION lib/${PROJECT_NAME})
+install(DIRECTORY launch config lab DESTINATION share/${PROJECT_NAME})
 ament_package()

@@ -1,0 +1,148 @@
+[INFO] [isaac_sim-1]: process started with pid [7169]
+[INFO] [robot_state_publisher-2]: process started with pid [7171]
+[INFO] [ik_node.py-3]: process started with pid [7173]
+[INFO] [hold_panel.py-4]: process started with pid [7175]
+[INFO] [rviz2-5]: process started with pid [7177]
+[rviz2-5] [INFO] [1797851304.857979682] [openarm_ik_view]: Connected on namespace: /openarm_demo/left/palm
+[rviz2-5] [INFO] [1797851304.858461804] [openarm_ik_view]: Connected on namespace: /openarm_demo/palm
+[isaac_sim-1] Collision audit: self=True floor=True adjacent=14 matched shapes=99
+[isaac_sim-1] [INFO] [1797851323.518573049] [openarm_demo.isaac_openarm_adapter]: PhysX ready | names=['openarm_left_joint1', 'openarm_right_joint1', 'openarm_left_joint2', 'openarm_right_joint2', 'openarm_left_joint3', 'openarm_right_joint3', 'openarm_left_joint4', 'openarm_right_joint4', 'openarm_left_joint5', 'openarm_right_joint5', 'openarm_left_joint6', 'openarm_right_joint6', 'openarm_left_joint7', 'openarm_right_joint7'] indices={'right': [1, 3, 5, 7, 9, 11, 13], 'left': [0, 2, 4, 6, 8, 10, 12]}
+[ik_node.py-3] [INFO] [1797851354.183049910] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851354.185155866] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851355.496174564] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.1174e+01  1.0000e-03 -3.0000e-03  4.2759e+01  3.0000e-03  2.1585e+01
+[ik_node.py-3] [INFO] [1797851356.091833487] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.0516e+01  9.0000e-03 -1.7780e+00  4.2552e+01 -3.1770e+00  2.7027e+01
+[ik_node.py-3] [WARN] [1797851356.559610503] [openarm_demo.palm_ik]: Pose IK failed or outside limits | keeping previous target
+[ik_node.py-3] [INFO] [1797851356.577404931] [openarm_demo.palm_ik]: XYZ mm [ 352.  -380.   522.8] | J1-J7 deg [40.15  28.034  9.617 42.441 -3.236 26.735 -4.536] | IK 0.00044 mm
+[ik_node.py-3] [INFO] [1797851358.356907344] [openarm_demo.palm_ik]: XYZ mm [ 357.  -380.   522.8] | J1-J7 deg [42.407 27.797  9.337 39.437 -3.234 26.704 -4.522] | IK 0.00038 mm
+[ik_node.py-3] [WARN] [1797851359.144742447] [openarm_demo.palm_ik]: IK did not converge | keeping previous target
+[ik_node.py-3] [INFO] [1797851359.206184136] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851360.401206275] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0619e+01 -1.1000e-02  4.5300e-01
+[ik_node.py-3] [INFO] [1797851361.767266437] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 20.521   0.2     1.234  42.552   3.828 -27.014   4.199] | IK 0.00066 mm
+[ik_node.py-3] [WARN] [1797851363.153683828] [openarm_demo.left_palm_ik]: IK did not converge | keeping previous target
+[ik_node.py-3] [INFO] [1797851363.204091759] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851363.216729683] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851364.357167210] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.3000e-02  5.7789e+01 -1.3000e-02  6.1900e-01
+[ik_node.py-3] [INFO] [1797851364.638576458] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851366.236205157] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851366.247909108] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851367.430324295] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851367.651990915] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[ik_node.py-3] [INFO] [1797851369.225968023] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851369.237263121] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [WARN] [1797851370.769394787] [openarm_demo.palm_ik]: Collision: right_ee_link1 / body_link0 | keeping previous target
+[ik_node.py-3] [WARN] [1797851370.818524229] [openarm_demo.left_palm_ik]: Collision: left_ee_link1 / body_link0 | keeping previous target
+[ik_node.py-3] [INFO] [1797851370.839445463] [openarm_demo.palm_ik]: XYZ mm [250.   0. 400.] | J1-J7 deg [ 7.4350e+00 -9.9980e+00 -2.3851e+01  6.0406e+01  1.2000e-02 -6.6600e-01
+[ik_node.py-3] [WARN] [1797851370.864792637] [openarm_demo.left_palm_ik]: Collision: right_ee_link1 / left_ee_link1 | keeping previous target
+[ik_node.py-3] [INFO] [1797851372.805464765] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851377.940603184] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851377.961801073] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[isaac_sim-1] [INFO] [1797851378.295777965] [openarm_demo.isaac_openarm_adapter]: HOLD
+[isaac_sim-1] [INFO] [1797851380.128280364] [openarm_demo.isaac_openarm_adapter]: READY for a new command
+[isaac_sim-1] [WARN] [1797851381.898288237] [openarm_demo.isaac_openarm_adapter]: Discarded stale or future trajectory
+[ik_node.py-3] [INFO] [1797851382.573903549] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[isaac_sim-1] [INFO] [1797851382.990760008] [openarm_demo.isaac_openarm_adapter]: HOLD
+[isaac_sim-1] [INFO] [1797851383.084438526] [openarm_demo.isaac_openarm_adapter]: HOLD
+[isaac_sim-1] [INFO] [1797851383.129056467] [openarm_demo.isaac_openarm_adapter]: READY for a new command
+[ik_node.py-3] [INFO] [1797851520.570348528] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.2264e+01  4.2000e-02 -5.1000e-02  4.0620e+01  1.1000e-02 -4.5200e-01
+[ik_node.py-3] [INFO] [1797851522.312090359] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851523.880877242] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0620e+01 -1.1000e-02  4.5200e-01
+[ik_node.py-3] [INFO] [1797851525.606275111] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851527.143549871] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.2264e+01  4.2000e-02 -5.1000e-02  4.0619e+01  1.1000e-02 -4.5300e-01
+[ik_node.py-3] [INFO] [1797851528.789468170] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851530.739872555] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0619e+01 -1.1000e-02  4.5300e-01
+[ik_node.py-3] [INFO] [1797851532.207194565] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851533.791224579] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.2264e+01  4.2000e-02 -5.1000e-02  4.0619e+01  1.1000e-02 -4.5300e-01
+[ik_node.py-3] [INFO] [1797851535.521012670] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851537.438614983] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0619e+01 -1.1000e-02  4.5300e-01
+[ik_node.py-3] [INFO] [1797851539.204333858] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851540.862438606] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.2264e+01  4.2000e-02 -5.1000e-02  4.0619e+01  1.1000e-02 -4.5300e-01
+[ik_node.py-3] [INFO] [1797851542.295616961] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851543.810966870] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0619e+01 -1.1000e-02  4.5300e-01
+[ik_node.py-3] [INFO] [1797851545.595197878] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851547.093282208] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [WARN] [1797851547.472747034] [openarm_demo.palm_ik]: IK did not converge | keeping previous target
+[ik_node.py-3] [INFO] [1797851549.029476626] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851551.215442229] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851551.574720882] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851552.620518617] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[ik_node.py-3] [WARN] [1797851552.951378625] [openarm_demo.left_palm_ik]: IK did not converge | keeping previous target
+[ik_node.py-3] [INFO] [1797851554.749506517] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851556.857512751] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[ik_node.py-3] [INFO] [1797851557.105094361] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851557.909072286] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851557.928973732] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[isaac_sim-1] [INFO] [1797851558.336631645] [openarm_demo.isaac_openarm_adapter]: HOLD
+[isaac_sim-1] [INFO] [1797851560.273967888] [openarm_demo.isaac_openarm_adapter]: READY for a new command
+[ik_node.py-3] [INFO] [1797851562.270057934] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851563.087670598] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851564.203959034] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851564.219134069] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[isaac_sim-1] [INFO] [1797851564.706338558] [openarm_demo.isaac_openarm_adapter]: HOLD
+[isaac_sim-1] [INFO] [1797851566.446570003] [openarm_demo.isaac_openarm_adapter]: READY for a new command
+[ik_node.py-3] [INFO] [1797851568.688054748] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851569.698627696] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851570.700342130] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851570.714930818] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[isaac_sim-1] [INFO] [1797851571.032462085] [openarm_demo.isaac_openarm_adapter]: HOLD
+[isaac_sim-1] [INFO] [1797851572.699583248] [openarm_demo.isaac_openarm_adapter]: READY for a new command
+[ik_node.py-3] [INFO] [1797851574.743571439] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851575.770802501] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851641.138847127] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.2264e+01  4.2000e-02 -5.1000e-02  4.0619e+01  1.1000e-02 -4.5300e-01
+[ik_node.py-3] [INFO] [1797851642.806421400] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851644.457215055] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0619e+01 -1.1000e-02  4.5300e-01
+[ik_node.py-3] [INFO] [1797851645.555123273] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851646.588546237] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.2264e+01  4.2000e-02 -5.1000e-02  4.0619e+01  1.1000e-02 -4.5300e-01
+[ik_node.py-3] [INFO] [1797851647.611554586] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851648.651332021] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0619e+01 -1.1000e-02  4.5300e-01
+[ik_node.py-3] [INFO] [1797851649.683733731] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851650.944636317] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.2264e+01  4.2000e-02 -5.1000e-02  4.0619e+01  1.1000e-02 -4.5300e-01
+[ik_node.py-3] [INFO] [1797851652.616288450] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851654.432614851] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0619e+01 -1.1000e-02  4.5300e-01
+[ik_node.py-3] [INFO] [1797851656.734356221] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851658.587637414] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.2264e+01  4.2000e-02 -5.1000e-02  4.0619e+01  1.1000e-02 -4.5300e-01
+[ik_node.py-3] [INFO] [1797851660.055378896] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851661.709126728] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0619e+01 -1.1000e-02  4.5300e-01
+[ik_node.py-3] [INFO] [1797851663.019083804] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851664.689779062] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [WARN] [1797851665.037447907] [openarm_demo.palm_ik]: IK did not converge | keeping previous target
+[ik_node.py-3] [INFO] [1797851667.122144716] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851669.281496400] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851669.505211308] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851670.559863757] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[ik_node.py-3] [WARN] [1797851671.072136506] [openarm_demo.left_palm_ik]: IK did not converge | keeping previous target
+[ik_node.py-3] [INFO] [1797851672.976580793] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851675.379395910] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[ik_node.py-3] [INFO] [1797851675.613958801] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851676.664368876] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851676.706107339] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[isaac_sim-1] [INFO] [1797851677.131181783] [openarm_demo.isaac_openarm_adapter]: HOLD
+[isaac_sim-1] [INFO] [1797851678.753109009] [openarm_demo.isaac_openarm_adapter]: READY for a new command
+[ik_node.py-3] [INFO] [1797851680.681435638] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851681.608151381] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851682.703626630] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851682.718626807] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[isaac_sim-1] [INFO] [1797851683.110587333] [openarm_demo.isaac_openarm_adapter]: HOLD
+[isaac_sim-1] [INFO] [1797851684.974291856] [openarm_demo.isaac_openarm_adapter]: READY for a new command
+[ik_node.py-3] [INFO] [1797851687.012195371] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851687.559910129] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851688.133727602] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.7440e+02] | J1-J7 deg [-3.1802e+01  7.2000e-02 -7.2000e-02  5.7784e+01  1.6000e-02 -6.4600e-01
+[ik_node.py-3] [INFO] [1797851688.147289160] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.7340e+02] | J1-J7 deg [ 3.1802e+01 -7.2000e-02  7.2000e-02  5.7784e+01 -1.6000e-02  6.4600e-01
+[isaac_sim-1] [INFO] [1797851688.395353427] [openarm_demo.isaac_openarm_adapter]: HOLD
+[isaac_sim-1] [INFO] [1797851689.559860527] [openarm_demo.isaac_openarm_adapter]: READY for a new command
+[ik_node.py-3] [INFO] [1797851691.201257039] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851691.896486599] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [WARN] [1797851705.038392599] [openarm_demo.left_palm_ik]: IK did not converge | keeping previous target
+[ik_node.py-3] [INFO] [1797851706.017599077] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.8844e+02] | J1-J7 deg [ 3.5751e+01 -7.7000e-02  8.4000e-02  6.4811e+01 -1.6000e-02  7.2900e-01
+[ik_node.py-3] [INFO] [1797851710.246437592] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  3.0296e+02] | J1-J7 deg [-3.9026e+01  9.3000e-02 -8.9000e-02  7.0596e+01  1.7000e-02 -7.9200e-01
+[ik_node.py-3] [INFO] [1797851740.372284932] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[ik_node.py-3] [INFO] [1797851791.261571199] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851810.097430584] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.4440e+02] | J1-J7 deg [-2.2264e+01  4.2000e-02 -5.1000e-02  4.0619e+01  1.1000e-02 -4.5300e-01
+[ik_node.py-3] [INFO] [1797851815.222909635] [openarm_demo.palm_ik]: XYZ mm [ 2.0000e-01 -1.5235e+02  2.1440e+02] | J1-J7 deg [0. 0. 0. 0. 0. 0. 0.] | IK 0.00050 mm
+[ik_node.py-3] [INFO] [1797851821.168223213] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.4340e+02] | J1-J7 deg [ 2.2264e+01 -4.3000e-02  5.1000e-02  4.0619e+01 -1.1000e-02  4.5300e-01
+[ik_node.py-3] [INFO] [1797851826.404204841] [openarm_demo.left_palm_ik]: XYZ mm [2.0000e-01 1.5135e+02 2.1340e+02] | J1-J7 deg [-0. -0. -0.  0. -0. -0. -0.] | IK 0.00183 mm
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 7171]
+[INFO] [rviz2-5]: process has finished cleanly [pid 7177]
+[INFO] [hold_panel.py-4]: process has finished cleanly [pid 7175]
+[INFO] [ik_node.py-3]: process has finished cleanly [pid 7173]
+[isaac_sim-1] [637.927s] Simulation App Shutting Down
+[INFO] [isaac_sim-1]: process has finished cleanly [pid 7169]

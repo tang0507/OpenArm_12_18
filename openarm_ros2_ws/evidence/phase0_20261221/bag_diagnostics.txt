@@ -1,0 +1,13 @@
+SQLite integrity: ok
+moving state count, matched TF: 1337 1337
+moving TF - state receive ms [p50,p95,max] [0.228096  0.6094336 2.39616  ]
+right urdf velocity limits ['16.755', '16.755', '5.4454', '5.4454', '20.944', '20.944', '20.944']
+right total, consecutive equal stamps, negative deltas 51 2 0
+right individually measured sim ns 206733344115 xyz_mm [ 2.00180537e-01 -1.52349674e+02  2.44399698e+02] q_rad [-3.88574898e-01  7.41555647e-04 -8.93220596e-04  7.08928347e-01
+  1.89690167e-04 -7.90346786e-03  3.31988279e-03]
+J4_deg 40.61860223931057 weighted J rank 6 sigma_min 0.06026037413457465 cond 10.025549476003249
+left urdf velocity limits ['16.755', '16.755', '5.4454', '5.4454', '20.944', '20.944', '20.944']
+left total, consecutive equal stamps, negative deltas 47 1 0
+left individually measured sim ns 208633344214 xyz_mm [2.00087836e-01 1.51351647e+02 2.43399735e+02] q_rad [ 3.88574958e-01 -7.45865982e-04  8.92167445e-04  7.08928406e-01
+ -1.89692888e-04  7.90346786e-03 -3.31985392e-03]
+J4_deg 40.61860565440515 weighted J rank 6 sigma_min 0.06026037869841027 cond 10.025548705601198

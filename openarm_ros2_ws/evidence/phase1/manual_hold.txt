@@ -1,0 +1,7 @@
+Stopped mid-motion, measured J1-J7 for both arms (rad) [ 7.0140e-02 -9.2090e-02 -1.6000e-04  2.1000e-04  1.6000e-04 -2.1000e-04
+  1.2744e-01  1.6732e-01 -4.0000e-05  5.0000e-05  1.4300e-03 -1.8800e-03
+ -4.6000e-04  6.0000e-04]
+Held and released with no replay. Max drift 0.00000000 rad
+Late pre-stop trajectory rejected by adapter
+Fresh left XYZ and right drag accepted after release
+Space only stops. Explicit release passed

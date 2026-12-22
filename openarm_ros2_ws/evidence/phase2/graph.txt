@@ -1,0 +1,13 @@
+joint_states pub ['isaac_openarm_adapter'] sub ['robot_state_publisher', 'palm_ik', 'left_palm_ik', 'minimum_distance']
+/clock pub ['isaac_openarm_adapter'] sub ['robot_state_publisher', 'palm_ik', 'left_palm_ik', 'minimum_distance', 'openarm_ik_view', 'transform_listener_impl_5b0d6c1de320', 'transform_listener_impl_5b0d6c2e18b0']
+/tf pub ['robot_state_publisher'] sub ['transform_listener_impl_5b0d6c1de320', 'transform_listener_impl_5b0d6c2e18b0']
+/tf_static pub ['robot_state_publisher'] sub ['transform_listener_impl_5b0d6c1de320', 'transform_listener_impl_5b0d6c2e18b0']
+distance/result pub ['minimum_distance'] sub ['distance_inspector']
+distance/markers pub ['minimum_distance'] sub ['openarm_ik_view']
+target_mm pub [] sub ['palm_ik']
+left/target_mm pub [] sub ['left_palm_ik']
+right_joint_trajectory_controller/joint_trajectory pub ['palm_ik'] sub ['isaac_openarm_adapter']
+left_joint_trajectory_controller/joint_trajectory pub ['left_palm_ik'] sub ['isaac_openarm_adapter']
+observer endpoints [('/openarm_demo/distance/markers', ['visualization_msgs/msg/MarkerArray']), ('/openarm_demo/distance/result', ['std_msgs/msg/String']), ('/parameter_events', ['rcl_interfaces/msg/ParameterEvent']), ('/rosout', ['rcl_interfaces/msg/Log'])]
+counts Counter({'valid': 339})
+wall Hz 56.5 sim Hz 59.99999687218951

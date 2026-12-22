@@ -1,0 +1,19 @@
+SQLite integrity: ok
+Unmatched joint stamps: simulation ns, host elapsed s, max abs qdot (rad/s)
+267050013927 106.251692 0.0001838434545788914
+267083347262 106.335347 0.00018384349823463708
+267100013930 106.360247 0.00018384346913080662
+267116680597 106.374597 0.00018384344002697617
+267133347265 106.391848 0.00018384349823463708
+Top 5 TF arrival differences: ms, sim ns, host elapsed s, max abs qdot (rad/s)
+[(331.62522315979004, 267033347260, 106.221688, 0.00018384342547506094), (258.18371772766113, 267066680595, 106.296754, 0.00018384342547506094), (140.78593254089355, 267150013932, 106.414562, 0.00018384346913080662), (119.02260780334473, 267166680600, 106.437367, 0.00018384344002697617), (96.72689437866211, 267183347268, 106.459895, 0.0001838434545788914)]
+right targets elapsed s and XYZ mm (last two) [(60.6457, [0.2, -152.348, 214.4]), (114.2645, [0.2, -152.348, 214.4])]
+right last trajectory times, host elapsed seconds: [79.66012787818909, 79.67567229270935, 79.69401144981384]
+right nonempty status warnings in drag/CLI window Counter()
+right drag count, first 3 and last 3 (elapsed, event, control, z mm): 35 [(78.67952, 1, 'move_z', 214.4), (78.67955, 4, 'move_z', 214.4), (78.68558, 1, 'move_z', 216.6373)] [(79.64498, 1, 'move_z', 302.9593), (79.65518, 1, 'move_z', 302.9593), (79.65522, 5, 'move_z', 302.9593)]
+last Z mm 302.95903576252744
+left targets elapsed s and XYZ mm (last two) [(61.3418, [0.2, 151.35, 213.4]), (109.8008, [0.2, 151.35, 213.4])]
+left last trajectory times, host elapsed seconds: [75.45173740386963, 75.46503949165344, 109.81983375549316]
+left nonempty status warnings in drag/CLI window Counter({'LEFT\nIK did not converge': 1})
+left drag count, first 3 and last 3 (elapsed, event, control, z mm): 35 [(74.46336, 1, 'move_z', 213.4), (74.46339, 4, 'move_z', 213.4), (74.46459, 1, 'move_z', 213.3791)] [(75.42387, 1, 'move_z', 288.4375), (75.43338, 1, 'move_z', 288.4375), (75.43343, 5, 'move_z', 288.4375)]
+last Z mm 213.40009686350965

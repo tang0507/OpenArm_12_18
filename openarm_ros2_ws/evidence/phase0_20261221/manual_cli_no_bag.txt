@@ -1,0 +1,25 @@
+publisher: beginning loop
+publishing #1: geometry_msgs.msg.Point(x=0.2, y=-152.348, z=244.4)
+
+world -> a725_palm_reference
+XYZ (mm)   0.200 -152.350 244.401
+RPY (deg)  -108.808 -0.164 90.114
+publisher: beginning loop
+publishing #1: geometry_msgs.msg.Point(x=0.2, y=-152.348, z=214.4)
+
+world -> a725_palm_reference
+XYZ (mm)   0.200 -152.350 214.400
+RPY (deg)  -90.000 0.000 90.000
+Waiting for at least 1 matching subscription(s)...
+publisher: beginning loop
+publishing #1: geometry_msgs.msg.Point(x=0.2, y=151.35, z=243.4)
+
+world -> left_palm_reference
+XYZ (mm)   0.200 151.352 243.401
+RPY (deg)  108.808 -0.163 -90.115
+publisher: beginning loop
+publishing #1: geometry_msgs.msg.Point(x=0.2, y=151.35, z=213.4)
+
+world -> left_palm_reference
+XYZ (mm)   0.200 151.350 213.400
+RPY (deg)  90.000 -0.000 -90.000

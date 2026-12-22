@@ -1,0 +1,13 @@
+target_mm [] [('/openarm_demo', 'palm_ik')]
+left/target_mm [] [('/openarm_demo', 'left_palm_ik')]
+right_joint_trajectory_controller/joint_trajectory [('/openarm_demo', 'palm_ik')] [('/openarm_demo', 'isaac_openarm_adapter')]
+left_joint_trajectory_controller/joint_trajectory [('/openarm_demo', 'left_palm_ik')] [('/openarm_demo', 'isaac_openarm_adapter')]
+publisher: beginning loop
+publishing #1: geometry_msgs.msg.Point(x=0.2, y=-152.348, z=214.4)
+
+world -> a725_palm_reference
+XYZ (mm)   0.200 -152.350 214.400
+RPY (deg)  -90.000 0.000 90.000
+world -> left_palm_reference
+XYZ (mm)   0.200 151.350 213.400
+RPY (deg)  90.000 -0.000 -90.000

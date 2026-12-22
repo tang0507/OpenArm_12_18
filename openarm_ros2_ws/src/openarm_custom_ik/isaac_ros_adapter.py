@@ -5,6 +5,8 @@ from rclpy.node import Node
 from rclpy.time import Time
 from rosgraph_msgs.msg import Clock
 from sensor_msgs.msg import JointState
+from std_msgs.msg import Bool
+from std_srvs.srv import SetBool
 from geometry_msgs.msg import PointStamped, PoseStamped
 from trajectory_msgs.msg import JointTrajectory
 
@@ -27,14 +29,21 @@ class ArmChannel:
         prefix = 'left/' if side == 'left' else ''
         self.tcp = node.create_publisher(PointStamped, prefix + 'isaac_tcp', 1)
         self.pose_pub = node.create_publisher(PoseStamped, prefix + 'isaac_pose', 1)
-        node.create_subscription(JointTrajectory, f'{side}_joint_trajectory_controller/joint_trajectory',
-                                 self.command, 1)
+        if getattr(node, 'accept_manual', True):
+            node.create_subscription(JointTrajectory, f'{side}_joint_trajectory_controller/joint_trajectory',
+                                     self.command, 1)
 
     def command(self, msg):
-        if self.node.paused or not self.node.tick:
+        if self.node.held or self.node.paused or not self.node.tick:
+            return
+        # IK stamps each immediate goal with the feedback used for solving.
+        # After a release, even a delayed pre-stop solve must be discarded.
+        stamp = Time.from_msg(msg.header.stamp).nanoseconds
+        if stamp <= self.node.released_ns or stamp > Time(seconds=self.node.now).nanoseconds:
+            self.node.get_logger().warning('Discarded stale or future trajectory')
             return
         if (set(msg.joint_names) != set(self.names) or len(msg.joint_names) != 7
-                or len(msg.points) != 1 or msg.header.stamp.sec or msg.header.stamp.nanosec):
+                or len(msg.points) != 1):
             self.node.get_logger().warning('Expected one immediate seven-axis position goal')
             return
         point = msg.points[0]
@@ -97,6 +106,9 @@ class Adapter(Node):
         super().__init__('isaac_openarm_adapter', namespace='/openarm_demo')
         self.arm = arm
         self.collision = collision
+        self.world_index = (list(arm.shared_metatype.link_names).index('world')
+                            if collision.lab else None)
+        self.world_reference = None
         self.names = list(arm.shared_metatype.dof_names)
         self.instance = np.array([0], dtype=np.uint32)
         self.targets = arm.get_dof_positions().copy()
@@ -108,6 +120,10 @@ class Adapter(Node):
         self.failure = None
         self.last_guard = 0.
         self.paused = False
+        self.held = False
+        self.released_ns = -1
+        self.hold_state = self.create_publisher(Bool, 'hold_state', 10)
+        self.create_service(SetBool, 'set_hold', self.set_hold)
         self.feedback = self.create_publisher(JointState, 'joint_states', 1)
         self.clock_pub = self.create_publisher(Clock, '/clock', 1)
         self.channels = {}
@@ -118,11 +134,37 @@ class Adapter(Node):
         indices = {side: c.indices for side, c in self.channels.items()}
         self.get_logger().info(f'PhysX ready | names={self.names} indices={indices}')
 
+    def set_hold(self, request, response):
+        # Called on the Kit thread between physics steps. Never pause the
+        # timeline: keep measuring and publishing the actual joint positions.
+        if request.data and not self.held:
+            self.held = True
+            for channel in self.channels.values():
+                channel.plan = None
+            self.targets[:] = self.arm.get_dof_positions()
+            if not np.isfinite(self.targets).all():
+                raise RuntimeError('Cannot hold invalid PhysX positions')
+            self.arm.set_dof_position_targets(self.targets, self.instance)
+            # Simulation only. Cancel residual momentum without teleporting joints.
+            self.arm.set_dof_velocities(np.zeros_like(self.targets), self.instance)
+        elif not request.data and self.held:
+            if self.paused or not self.tick:
+                response.message = 'Resume the Isaac timeline before releasing'
+                return response
+            self.released_ns = Time(seconds=self.now).nanoseconds
+            self.held = False
+        self.hold_state.publish(Bool(data=self.held))
+        response.success = True
+        response.message = 'HOLD' if self.held else 'READY for a new command'
+        self.get_logger().info(response.message)
+        return response
+
     def pause(self):
         self.paused = True
         for channel in self.channels.values():
             channel.plan = None
-            self.targets[0, channel.indices] = channel.measured
+            if not self.held:
+                self.targets[0, channel.indices] = channel.measured
 
     def guard(self):
         # Discovery is independent of simulation time, even during a pause.
@@ -152,6 +194,8 @@ class Adapter(Node):
         for channel in self.channels.values():
             channel.update(q)
         self.arm.set_dof_position_targets(self.targets, self.instance)
+        if self.tick % 24 == 0:
+            self.hold_state.publish(Bool(data=self.held))
         if self.tick % 4:
             return
         # No echo of the goal. Both samples come from the same physics step.
@@ -162,5 +206,12 @@ class Adapter(Node):
         state.velocity = self.arm.get_dof_velocities()[0].tolist()
         self.feedback.publish(state)
         links = self.arm.get_link_transforms()[0]
+        if self.world_index is not None:
+            fixed = links[self.world_index]
+            if self.world_reference is None:
+                self.world_reference = fixed.copy()
+                self.get_logger().info(f'Fixed table and plate on PhysX world {fixed.tolist()}')
+            if not np.isfinite(fixed).all() or np.max(np.abs(fixed-self.world_reference)) > 1.e-6:
+                raise RuntimeError('Fixed lab environment moved')
         for channel in self.channels.values():
             channel.publish_pose(links, stamp)

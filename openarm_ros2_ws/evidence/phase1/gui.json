@@ -1,0 +1,50 @@
+{
+  "pulses": [
+    {
+      "arms": [
+        "right"
+      ],
+      "dx_mm": [
+        2.9182897480204217,
+        0.0
+      ]
+    },
+    {
+      "arms": [
+        "left"
+      ],
+      "dx_mm": [
+        0.0,
+        2.91844584283731
+      ]
+    },
+    {
+      "arms": [
+        "right",
+        "left"
+      ],
+      "dx_mm": [
+        2.9184403316412446,
+        2.9182832898861393
+      ]
+    }
+  ],
+  "moving_matched": 193,
+  "matched": 318,
+  "joint_samples": 319,
+  "held_drift_rad": 0.0,
+  "tf_physx_max_mm_deg": [
+    0.00023803310340537995,
+    4.760860483398206e-05
+  ],
+  "accepted": 41,
+  "nodes": [
+    "phase1_probe",
+    "isaac_openarm_adapter",
+    "robot_state_publisher",
+    "dls_controller",
+    "hold_panel",
+    "openarm_ik_view",
+    "transform_listener_impl_5f4072de8350"
+  ]
+}

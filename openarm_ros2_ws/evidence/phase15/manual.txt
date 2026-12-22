@@ -1,0 +1,60 @@
+Verified sole Isaac state and clock source
+Initial status RIGHT
+Palm(mm):0.2,-151.3,205.4
+RPY(deg):-90.0,-0.0,90.0
+Error:0.000mm
+a725_palm_reference PhysX mm [ 2.0011000e-01 -1.5135006e+02  2.0539999e+02] TF mm [ 2.0000e-01 -1.5135e+02  2.0540e+02]
+left_palm_reference PhysX mm [  0.35536 152.88414 205.23545] TF mm [  0.35524 152.8841  205.23536]
+a725_palm_reference PhysX mm [ 1.9834000e-01 -1.5134984e+02  2.3538278e+02] TF mm [ 1.9821000e-01 -1.5134977e+02  2.3538276e+02]
+Drag from straight down reached
+a725_palm_reference PhysX mm [ 2.0519000e-01 -1.5134956e+02  2.3539530e+02] TF mm [ 2.0292000e-01 -1.5134955e+02  2.3539775e+02]
+PhysX and TF reached RPY (-90, 0, 90)
+a725_palm_reference PhysX mm [ 2.0073000e-01 -1.5134759e+02  2.3540056e+02] TF mm [ 2.0074000e-01 -1.5134748e+02  2.3540055e+02]
+PhysX and TF reached RPY (-85, 5, 95)
+a725_palm_reference PhysX mm [ 2.0027000e-01 -1.5134961e+02  2.3540116e+02] TF mm [ 2.0013000e-01 -1.5134951e+02  2.3540112e+02]
+Incompatible pose rejected without XYZ fallback
+a725_palm_reference PhysX mm [ 351.99683 -379.99602  522.79192] TF mm [ 351.99684 -379.99592  522.79176]
+Reached 352.0
+a725_palm_reference PhysX mm [ 356.98889 -379.99931  522.80257] TF mm [ 356.98902 -379.99908  522.80232]
+Reached 357.0
+a725_palm_reference PhysX mm [ 357.00108 -380.00208  532.78212] TF mm [ 357.00104 -380.00194  532.78191]
+Drag feedback reached
+a725_palm_reference PhysX mm [ 357.00018 -380.00022  532.80058] TF mm [ 357.00022 -380.00011  532.80042]
+Unreachable point rejected
+a725_palm_reference PhysX mm [   0.20832 -151.36005  205.39994] TF mm [   0.2084  -151.35995  205.39998]
+Returned to start
+left_palm_reference PhysX mm [  0.35347 152.88583 235.21806] TF mm [  0.35344 152.88579 235.21811]
+left_palm_reference PhysX mm [  0.35764 152.88388 235.23351] TF mm [  0.35758 152.88388 235.23358]
+left_palm_reference PhysX mm [ 10.33665 152.8858  235.23647] TF mm [ 10.33669 152.88576 235.23638]
+Left XYZ, RPY, drag and unreachable goal passed with right held
+a725_palm_reference PhysX mm [ 2.0011000e-01 -1.5135006e+02  2.0539999e+02] TF mm [ 2.0000e-01 -1.5135e+02  2.0540e+02]
+a725_palm_reference PhysX mm [ 2.0011000e-01 -1.5135006e+02  2.0539999e+02] TF mm [ 2.0000e-01 -1.5135e+02  2.0540e+02]
+a725_palm_reference PhysX mm [ 2.0011000e-01 -1.5135006e+02  2.0539999e+02] TF mm [ 2.0000e-01 -1.5135e+02  2.0540e+02]
+left_palm_reference PhysX mm [  0.36776 152.88577 205.2354 ] TF mm [  0.36779 152.88566 205.2353 ]
+a725_palm_reference PhysX mm [ 1.9977000e-01 -1.5134963e+02  2.6538770e+02] TF mm [ 1.9969000e-01 -1.5134962e+02  2.6538780e+02]
+left_palm_reference PhysX mm [  0.35522 152.8856  265.23523] TF mm [  0.3551  152.88566 265.23519]
+Overlapping left then right passed
+a725_palm_reference PhysX mm [   0.20969 -151.35025  205.4001 ] TF mm [   0.20554 -151.35009  205.40003]
+a725_palm_reference PhysX mm [   0.20969 -151.35025  205.4001 ] TF mm [   0.20554 -151.35009  205.40003]
+a725_palm_reference PhysX mm [   0.20969 -151.35025  205.4001 ] TF mm [   0.20554 -151.35009  205.40003]
+left_palm_reference PhysX mm [  0.37149 152.88451 205.23554] TF mm [  0.37149 152.88444 205.23549]
+a725_palm_reference PhysX mm [ 1.9980000e-01 -1.5134965e+02  2.6538784e+02] TF mm [ 1.9971000e-01 -1.5134962e+02  2.6538785e+02]
+left_palm_reference PhysX mm [  0.35495 152.88565 265.22315] TF mm [  0.35493 152.88568 265.22315]
+Overlapping right then left passed
+a725_palm_reference PhysX mm [   0.2097  -151.35023  205.40007] TF mm [   0.20556 -151.35009  205.40003]
+a725_palm_reference PhysX mm [   0.2097  -151.35023  205.40007] TF mm [   0.20556 -151.35009  205.40003]
+a725_palm_reference PhysX mm [   0.2097  -151.35023  205.40007] TF mm [   0.20556 -151.35009  205.40003]
+left_palm_reference PhysX mm [  0.37139 152.88451 205.23554] TF mm [  0.37142 152.88444 205.23548]
+Dual arms returned to start
+Torso blocked for right XYZ and left drag, zero trajectories
+a725_palm_reference PhysX mm [ 2.4999730e+02 -6.2300000e-03  3.9998599e+02] TF mm [ 2.4999726e+02 -6.1600000e-03  3.9998589e+02]
+Opposing target rejected while right reached its goal
+a725_palm_reference PhysX mm [   0.21755 -151.3421   205.40002] TF mm [   0.21744 -151.34205  205.40003]
+Recovered after collision rejection
+Stopped mid-motion, measured J1-J7 for both arms (rad) [ 7.0140e-02 -1.2509e-01 -1.6000e-04  2.8000e-04  1.6000e-04 -2.8000e-04
+  1.2744e-01  2.2728e-01 -4.0000e-05  6.0000e-05  1.4300e-03 -2.5500e-03
+ -4.6000e-04  8.1000e-04]
+Held and released with no replay. Max drift 0.00000000 rad
+Late pre-stop trajectory rejected by adapter
+Fresh left XYZ and right drag accepted after release
+Space only stops. Explicit release passed

@@ -1,0 +1,74 @@
+[
+  {
+    "side": "right",
+    "case": "invalid",
+    "drift": 0.0,
+    "source": 1483333410,
+    "request": 1516666745,
+    "first_still_ms": 33.333335,
+    "session_changed": true
+  },
+  {
+    "side": "right",
+    "case": "missing",
+    "drift": 0.0,
+    "source": 2783333478,
+    "request": 2816666813,
+    "first_still_ms": 100.000005,
+    "session_changed": true
+  },
+  {
+    "side": "right",
+    "case": "stopped_stream",
+    "drift": 0.0,
+    "source": 4150000216,
+    "request": 4183333551,
+    "first_still_ms": 133.33334,
+    "session_changed": true
+  },
+  {
+    "side": "right",
+    "case": "manual_hold",
+    "drift": 0.0,
+    "source": 5550000289,
+    "request": 5583333624,
+    "first_still_ms": 16.666668,
+    "session_changed": true
+  },
+  {
+    "side": "left",
+    "case": "invalid",
+    "drift": 0.0,
+    "source": 6833333689,
+    "request": 6866667024,
+    "first_still_ms": 16.666668,
+    "session_changed": true
+  },
+  {
+    "side": "left",
+    "case": "missing",
+    "drift": 0.0,
+    "source": 8116667089,
+    "request": 8150000425,
+    "first_still_ms": 100.000005,
+    "session_changed": true
+  },
+  {
+    "side": "left",
+    "case": "stopped_stream",
+    "drift": 0.0,
+    "source": 9483333827,
+    "request": 9516667162,
+    "first_still_ms": 133.333341,
+    "session_changed": true
+  },
+  {
+    "side": "left",
+    "case": "manual_hold",
+    "drift": 0.0,
+    "source": 10883333900,
+    "request": 10916667236,
+    "first_still_ms": 16.666667,
+    "session_changed": true
+  }
+]

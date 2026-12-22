@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link name="optical_table">
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/optical_table.stl" />
+      </geometry>
+      <material name="lab_optical_table">
+        <color rgba="0.31 0.35 0.39 1" />
+      </material>
+    </visual>
+    <collision name="optical_table_box">
+      <geometry>
+        <box size="1.2 0.600000000000005 0.2" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="optical_table_joint" type="fixed">
+    <parent link="world" />
+    <child link="optical_table" />
+    <origin xyz="0.1225 0.0125000000000007 -0.108" rpy="0 0 0" />
+  </joint>
+  <link name="mount_plate">
+    <visual>
+      <geometry>
+        <mesh filename="package://openarm_custom_ik/lab/meshes/mount_plate.stl" />
+      </geometry>
+      <material name="lab_mount_plate">
+        <color rgba="0.61 0.64 0.68 1" />
+      </material>
+    </visual>
+    <collision name="mount_plate_box">
+      <geometry>
+        <box size="0.169000000000001 0.219000000000001 0.00800000000000002" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="mount_plate_joint" type="fixed">
+    <parent link="world" />
+    <child link="mount_plate" />
+    <origin xyz="-0.0025000000000004 0.0125000000000005 -0.00399999999999999" rpy="0 0 0" />
+  </joint>
+</robot>

@@ -23,7 +23,7 @@ LEFT_MOUNT = np.array([0., .030, .697])
 
 class ArmFrame:
     """Map world goals and URDF joints to the existing right-chain solver."""
-    def __init__(self, side):
+    def __init__(self, side, shift=None):
         if side not in ('right', 'left'):
             raise ValueError(side)
         self.left = side == 'left'
@@ -33,6 +33,9 @@ class ArmFrame:
         self.signs = np.array([-1., -1., -1., 1., -1., -1., -1.]) if self.left else np.ones(7)
         self.S = np.diag([1., -1., 1.]) if self.left else np.eye(3)
         self.offset = LEFT_MOUNT - self.S @ RIGHT_MOUNT if self.left else np.zeros(3)
+
+        if shift is not None:
+            self.offset += np.asarray(shift)
 
     def reflect_limits(self, limits):
         return np.sort(limits * self.signs[:, None], axis=1)
@@ -232,11 +235,17 @@ def isaac_colliders(robot):
         ET.SubElement(ET.SubElement(collision, 'geometry'), 'box', size='0.0386 0.0341 0.0412')
 
 
-def isaac_model(folder, *, fixed_orientation=False):
+def isaac_model(folder, *, fixed_orientation=False, lab=False):
     """Export the displayed description to Isaac with local mesh paths."""
     import json
-    robot, _ = build_robot(mock=False)
-    isaac_colliders(robot)
+    if lab:
+        path = Path(get_package_share_directory('openarm_custom_ik'))/'lab/openarm_lab.urdf.xacro'
+        robot = ET.fromstring(xacro.process_file(str(path)).toxml())
+        if robot.findall('.//ros2_control') or robot.findall(".//joint[@type='prismatic']"):
+            raise ValueError('Unexpected actuator in lab model')
+    else:
+        robot, _ = build_robot(mock=False)
+        isaac_colliders(robot)
     description = ET.tostring(robot, encoding='unicode')
     for mesh in robot.findall('.//mesh'):
         pkg, rel = mesh.get('filename').removeprefix('package://').split('/', 1)
@@ -264,5 +273,9 @@ def isaac_model(folder, *, fixed_orientation=False):
         arms[side] = dict(names=frame.names, initial=initial.tolist(), limits=limits.tolist(),
                           tcp_offset=[float(v) for v in origin.get('xyz').split()],
                           tcp_quaternion=kdl.Rotation.RPY(*tcp_rpy).GetQuaternion())
+        if lab:
+            mount = robot.find(f"joint[@name='openarm_{side}_base_link_mount_joint']/origin")
+            delta = np.fromstring(mount.get('xyz'), sep=' ') - (LEFT_MOUNT if frame.left else RIGHT_MOUNT)
+            arms[side]['mount_shift'] = delta.tolist()
     (folder / 'arms.json').write_text(json.dumps(arms))
     return description, arms

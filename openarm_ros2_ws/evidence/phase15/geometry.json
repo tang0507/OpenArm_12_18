@@ -1,0 +1,86 @@
+{
+  "openarm_right_link1": {
+    "occurrences": 22,
+    "max_vertex_m": 4.4313999212747075e-09,
+    "max_transform": 2.220446049250313e-16,
+    "lower_z_m": 0.5748456378868417
+  },
+  "openarm_right_link2": {
+    "occurrences": 26,
+    "max_vertex_m": 4.15919096962217e-09,
+    "max_transform": 2.220446049250313e-16,
+    "lower_z_m": 0.6103607355536257
+  },
+  "openarm_right_link3": {
+    "occurrences": 37,
+    "max_vertex_m": 7.660442565939838e-09,
+    "max_transform": 3.3306690738754696e-16,
+    "lower_z_m": 0.43764671137555194
+  },
+  "openarm_right_link4": {
+    "occurrences": 23,
+    "max_vertex_m": 4.128525089959469e-09,
+    "max_transform": 4.440892098500626e-16,
+    "lower_z_m": 0.36465426929746847
+  },
+  "openarm_right_link5": {
+    "occurrences": 41,
+    "max_vertex_m": 7.401599751276185e-09,
+    "max_transform": 4.440892098500626e-16,
+    "lower_z_m": 0.23815547341096796
+  },
+  "openarm_right_link6": {
+    "occurrences": 20,
+    "max_vertex_m": 1.998875049626278e-09,
+    "max_transform": 5.551115123125783e-16,
+    "lower_z_m": 0.20313212460143737
+  },
+  "openarm_right_ee_base_link": {
+    "occurrences": 2,
+    "max_vertex_m": 2.3377925816380728e-09,
+    "max_transform": 5.551115123125783e-16,
+    "lower_z_m": 0.19164834146404922
+  },
+  "openarm_left_link1": {
+    "occurrences": 22,
+    "max_vertex_m": 4.431400131084483e-09,
+    "max_transform": 2.220446049250313e-16,
+    "lower_z_m": 0.5746809955873757
+  },
+  "openarm_left_link2": {
+    "occurrences": 26,
+    "max_vertex_m": 4.1592555025088725e-09,
+    "max_transform": 3.3306690738754696e-16,
+    "lower_z_m": 0.6101960932541597
+  },
+  "openarm_left_link3": {
+    "occurrences": 37,
+    "max_vertex_m": 7.6720229172227e-09,
+    "max_transform": 4.440892098500626e-16,
+    "lower_z_m": 0.4374820690768557
+  },
+  "openarm_left_link4": {
+    "occurrences": 23,
+    "max_vertex_m": 4.137642967661597e-09,
+    "max_transform": 4.440892098500626e-16,
+    "lower_z_m": 0.36448962699815846
+  },
+  "openarm_left_link5": {
+    "occurrences": 41,
+    "max_vertex_m": 7.3804164456429594e-09,
+    "max_transform": 4.440892098500626e-16,
+    "lower_z_m": 0.23799083111150196
+  },
+  "openarm_left_link6": {
+    "occurrences": 20,
+    "max_vertex_m": 2.125386091274222e-09,
+    "max_transform": 4.440892098500626e-16,
+    "lower_z_m": 0.20296747227150647
+  },
+  "openarm_left_ee_base_link": {
+    "occurrences": 2,
+    "max_vertex_m": 2.0818275637587512e-09,
+    "max_transform": 4.440892098500626e-16,
+    "lower_z_m": 0.19148369853700173
+  }
+}
